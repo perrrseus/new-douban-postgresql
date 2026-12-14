@@ -1,0 +1,11 @@
+.env
+.git
+.local
+.cache
+.venv
+**/__pycache__
+.pytest_cache
+data
+docs
+*.pdf
+新豆瓣*

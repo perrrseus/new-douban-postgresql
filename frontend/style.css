@@ -1,0 +1,56 @@
+:root {
+  color-scheme: light;
+  font: 16px/1.6 system-ui, "Microsoft YaHei", sans-serif;
+  background: #f7f8f4;
+  color: #222e26;
+  --green: #275d43;
+  --soft: #58675d;
+  --line: #d8e1d8;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: var(--green); text-underline-offset: 3px; }
+a:hover { color: #183c2b; }
+.site-header {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  padding: .75rem max(1rem, calc((100vw - 1000px) / 2));
+  border-bottom: 1px solid var(--line);
+  background: #eaf1e7;
+}
+.brand { font-size: 1.35rem; font-weight: 800; text-decoration: none; }
+nav, #account, .actions, form.inline { display: flex; align-items: end; flex-wrap: wrap; gap: .6rem 1rem; }
+nav a, #account a { text-decoration: none; }
+#account { margin-left: auto; align-items: center; }
+.page { max-width: 1000px; margin: auto; padding: 1rem 1rem 4rem; }
+h1 { margin: .65rem 0 1rem; line-height: 1.2; }
+h2 { margin: 1.5rem 0 .6rem; font-size: 1.25rem; }
+h3 { margin: 0; font-size: 1.03rem; }
+p { margin: .5rem 0; overflow-wrap: anywhere; }
+.muted, small { color: var(--soft); }
+.panel { border: 1px solid var(--line); background: #fff; border-radius: .6rem; padding: 1rem; margin: .75rem 0; min-width: 0; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: .8rem; }
+.grid .panel { margin: 0; }
+.rows { padding: 0; list-style: none; }
+.rows > li { padding: .65rem 0; border-bottom: 1px solid var(--line); overflow-wrap: anywhere; }
+.rows > li:last-child { border-bottom: 0; }
+form { display: grid; justify-items: start; gap: .7rem; }
+label { display: grid; gap: .25rem; }
+input, textarea, select, button {
+  font: inherit;
+  border: 1px solid #aab9ae;
+  background: #fff;
+  color: inherit;
+  border-radius: .35rem;
+  padding: .3rem .55rem;
+  max-width: 100%;
+}
+textarea { width: min(100%, 35rem); resize: vertical; }
+button { cursor: pointer; background: #eff5ec; color: var(--green); }
+button:hover { background: #e2eddf; }
+button:disabled { cursor: progress; opacity: .6; }
+.count { font-variant-numeric: tabular-nums; }
+#notice:not(:empty) { padding: .55rem .75rem; background: #eaf1e7; border-radius: .4rem; }
+#notice.error { background: #f7e8e4; color: #852e24; }
