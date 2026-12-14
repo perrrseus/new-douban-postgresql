@@ -50,4 +50,3 @@ python -m pytest -vv
 | 真实豆瓣样本采集和导入 | 第一次获取 `robots.txt` 时沙箱代理超时。网络授权后，采集器读取公开规则和列表，第一部电影详情 `/subject/1292052/` 返回 HTTP 302。脚本退出码 1，保存记录 0 条。 | 实采未完成，真实样本导入未执行 |
 | Docker Compose | 官方 Compose v5.8.1 首次在全中文目录解析时无法生成默认项目名。增加固定项目名后 `config --quiet` 返回退出码 0，测试配置列出 `db`、`app`、`test-db`、`test`。此机没有可用的 Docker Engine。 | 配置校验通过，容器运行未执行 |
 | 本机开发服务 | 使用初始化后的开发库启动 FastAPI，首页和 `/api/movies` 均返回 HTTP 200，电影接口返回 `[]`，与真实样本尚未入库相符。 | 通过 |
-| 私有 GitHub 仓库 | GitHub CLI `auth status` 返回未登录。 | 远程创建与推送未执行 |

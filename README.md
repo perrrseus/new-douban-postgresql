@@ -2,7 +2,7 @@
 
 一个面向课程演示的电影评分与兴趣社区。游客可以浏览电影、搜索、按标签筛选、查看榜单和豆列。注册用户可以评分、写短评、标记观看状态、管理豆列、点赞及关注其他用户。
 
-GitHub 私有仓库 `new-douban-postgresql` 尚待认证后创建并推送。
+[GitHub 仓库 `perrrseus/new-douban-postgresql`](https://github.com/perrrseus/new-douban-postgresql)
 
 ## 技术栈
 

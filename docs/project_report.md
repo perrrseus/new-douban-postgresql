@@ -1,4 +1,4 @@
-GitHub 仓库地址待生成。仓库名为 `new-douban-postgresql`，当前 GitHub CLI 尚未认证。
+GitHub 仓库地址 [perrrseus/new-douban-postgresql](https://github.com/perrrseus/new-douban-postgresql)
 
 # 「新豆瓣」项目完成报告
 
@@ -41,4 +41,4 @@ GitHub 仓库地址待生成。仓库名为 `new-douban-postgresql`，当前 Git
 
 豆瓣电影公开列表可以读取，但第一条详情请求返回 HTTP 302，采集器随即停止。真实样本文件和真实样本入库尚未交付。导入和浏览器流程使用了测试库内构造的两部电影。Docker Compose 配置通过官方 CLI 校验，实际容器启动暂未验证。本地 PostgreSQL 和运行中的 FastAPI 已用于测试。
 
-沙箱内首次启动本机 PostgreSQL 和访问包索引失败。获允后在项目专用数据目录启动 PostgreSQL，将依赖保存在项目本地目录，完成实际测试。GitHub CLI 已下载并校验，登录检查返回未认证，私有仓库创建、推送和回填地址仍待认证。课程 PDF 要求最终报告提交至水杉，当前交付范围为工作区中的报告文件。
+沙箱内首次启动本机 PostgreSQL 和访问包索引失败。获允后在项目专用数据目录启动 PostgreSQL，将依赖保存在项目本地目录，完成实际测试。作者随后手动创建了 GitHub 仓库并提供仓库地址，已记录在报告首行和 README 中。课程 PDF 要求最终报告提交至水杉，当前交付范围为工作区中的报告文件。
