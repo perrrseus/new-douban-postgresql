@@ -80,6 +80,21 @@ def test_core_browser_workflows(running_site):
             alice.get_by_label("推荐语").fill("周末观看")
             click(alice, "收录电影")
             expect(alice.get_by_text("周末观看")).to_be_visible()
+            alice.get_by_role("link", name="甲 · 个人记录").click()
+            expect(alice.get_by_role("heading", name="个人记录")).to_be_visible()
+            expected_records = {
+                "观看状态": "· 看过", "评分": "· 5 星",
+                "短评": "浏览器验证短评", "豆列": "周末电影",
+            }
+            for title, content in expected_records.items():
+                section = alice.locator("section").filter(
+                    has=alice.get_by_role("heading", name=title, exact=True)
+                )
+                expect(section.get_by_text(content, exact=title in {"短评", "豆列"})).to_be_visible()
+                if title != "豆列":
+                    expect(section.get_by_role("link", name="试验电影 Alpha")).to_be_visible()
+            alice.get_by_role("link", name="周末电影", exact=True).click()
+            expect(alice.get_by_text("周末观看")).to_be_visible()
 
             register(bob, "bob", "乙")
             bob.get_by_role("link", name="试验电影 Alpha").click()

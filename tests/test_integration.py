@@ -4,7 +4,7 @@ import psycopg
 import pytest
 
 from scripts.clean_data import clean_records
-from scripts.import_data import import_movies
+from scripts.import_data import counts, import_movies
 from tests.conftest import TEST_CATALOG, add_account
 
 pytestmark = pytest.mark.integration
@@ -54,6 +54,20 @@ def test_import_invalid_record_is_atomic(db):
         import_movies(db, records)
     assert db.execute("SELECT count(*) FROM movie").fetchone() == (0,)
     assert db.execute("SELECT count(*) FROM director").fetchone() == (0,)
+
+
+def test_import_source_collision_rolls_back_partial_writes(db):
+    existing = deepcopy(TEST_CATALOG[1])
+    existing["douban_url"] = f"https://movielens.org/movies/{existing['douban_id']}"
+    import_movies(db, [existing])
+    before = counts(db)
+    # The first movie and its relations are inserted before the second ID collides.
+    with pytest.raises(ValueError, match="different source"):
+        import_movies(db, TEST_CATALOG)
+    assert counts(db) == before
+    assert db.execute("SELECT douban_id, douban_url FROM movie").fetchall() == [
+        (existing["douban_id"], existing["douban_url"])
+    ]
 
 
 def test_accounts_and_revocation(clients, db):
@@ -167,6 +181,41 @@ def test_status_and_personal_history(clients, catalog):
     assert one.get("/api/me/records").json()["statuses"] == []
 
 
+def test_personal_records_complete_and_isolated(clients, catalog):
+    one, two = clients
+    assert two.get("/api/me/records").status_code == 401
+    alice = add_account(one, "alice")
+    bob = add_account(two, "bob")
+    for client, user, external_id, score in (
+        (one, alice, "999000001", 5), (two, bob, "999000002", 2),
+    ):
+        movie = catalog[external_id]
+        path = f"/api/movies/{movie}"
+        assert client.post(path + "/rating", json={"rating": score}).status_code == 201
+        assert client.post(path + "/review", json={"content": f"user {user} review"}).status_code == 201
+        assert client.put(path + "/status", json={"status": "watching"}).status_code == 200
+        created = client.post("/api/lists", json={"name": f"user {user} list", "description": "personal"})
+        assert created.status_code == 201
+        data = client.get("/api/me/records").json()
+        assert set(data) == {"ratings", "reviews", "statuses", "lists"}
+        for kind in data:
+            assert len(data[kind]) == 1
+            assert data[kind][0]["user_id"] == user
+        for kind in ("ratings", "reviews", "statuses"):
+            assert data[kind][0]["movie_id"] == movie
+            assert data[kind][0]["title"] == ("试验电影 Alpha" if external_id == "999000001" else "试验电影 Beta")
+        assert data["ratings"][0]["rating"] == score
+        assert data["reviews"][0]["content"] == f"user {user} review"
+        assert data["statuses"][0]["status"] == "watching"
+        assert data["lists"][0]["list_id"] == created.json()["list_id"]
+        assert data["lists"][0]["name"] == f"user {user} list"
+    # Re-read Alice after Bob has created all four record types.
+    alice_records = one.get("/api/me/records").json()
+    assert all(len(items) == 1 and items[0]["user_id"] == alice for items in alice_records.values())
+    assert one.post("/api/auth/logout").status_code == 204
+    assert one.get("/api/me/records").status_code == 401
+
+
 def test_movie_lists_and_permission(clients, catalog, db):
     one, two = clients
     add_account(one, "alice")
@@ -215,6 +264,10 @@ def test_direct_sql_constraints_and_foreign_key_actions(clients, catalog, db):
     first, second = catalog.values()
     with pytest.raises(psycopg.errors.CheckViolation):
         db.execute("INSERT INTO rating (user_id, movie_id, rating) VALUES (%s, %s, 6)", (alice, first))
+    with pytest.raises(psycopg.errors.NotNullViolation):
+        db.execute("INSERT INTO rating (user_id, movie_id, rating) VALUES (%s, %s, NULL)", (alice, first))
+    with pytest.raises(psycopg.errors.ForeignKeyViolation):
+        db.execute("INSERT INTO rating (user_id, movie_id, rating) VALUES (%s, %s, 4)", (alice, -1))
     with pytest.raises(psycopg.errors.CheckViolation):
         db.execute("INSERT INTO review (user_id, movie_id, content) VALUES (%s, %s, %s)", (alice, first, "\t\n"))
     db.execute("INSERT INTO rating (user_id, movie_id, rating) VALUES (%s, %s, 5)", (alice, first))
@@ -247,3 +300,13 @@ def test_direct_sql_constraints_and_foreign_key_actions(clients, catalog, db):
     db.execute("DELETE FROM movie WHERE movie_id = %s", (second,))
     assert db.execute("SELECT * FROM movie_tag WHERE movie_id = %s", (second,)).fetchall() == []
     assert db.execute("SELECT * FROM movie_director WHERE movie_id = %s", (second,)).fetchall() == []
+    db.execute("INSERT INTO user_movie_status (user_id, movie_id, status) VALUES (%s, %s, 'watched')",
+               (bob, first))
+    with pytest.raises(psycopg.errors.ForeignKeyViolation):
+        db.execute("DELETE FROM movie WHERE movie_id = %s", (first,))
+    db.execute("DELETE FROM user_movie_status WHERE user_id = %s AND movie_id = %s", (bob, first))
+    list_id = db.execute("INSERT INTO movie_list (user_id, name) VALUES (%s, 'restrict test') RETURNING list_id",
+                         (bob,)).fetchone()[0]
+    db.execute("INSERT INTO list_item (list_id, movie_id) VALUES (%s, %s)", (list_id, first))
+    with pytest.raises(psycopg.errors.ForeignKeyViolation):
+        db.execute("DELETE FROM movie WHERE movie_id = %s", (first,))
