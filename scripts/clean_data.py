@@ -51,6 +51,8 @@ def clean_movie(row):
         raise ValueError("directors, tags and reviews must be nonempty arrays")
     unique_directors = {}
     for director in directors:
+        if not isinstance(director, dict):
+            raise ValueError("director must be an object")
         name = clean_text(director["name"], 100)
         person_id = director.get("douban_person_id")
         person_id = external_id(person_id) if person_id is not None else None
@@ -61,6 +63,8 @@ def clean_movie(row):
                        if d["douban_person_id"] or d["name"] not in known_names]
     clean_reviews = {}
     for review in reviews:
+        if not isinstance(review, dict):
+            raise ValueError("short review must be an object")
         author = clean_text(review["author"])
         content = clean_text(review["content"])
         normalized = {"author": author, "content": content}

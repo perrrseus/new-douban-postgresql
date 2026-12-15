@@ -39,6 +39,8 @@ GitHub 仓库地址 [perrrseus/new-douban-postgresql](https://github.com/perrrse
 
 在隔离的 PostgreSQL 14.24 中，空库初始化得到 13 张表、1 个视图、11 个辅助索引和 4 个业务触发器。11 个集成用例、1 个真实 Chrome 端到端用例通过。测试覆盖导入与重复导入、权限、实时评分统计、短评更新后保留点赞，以及 CASCADE 和 RESTRICT。逐项输入、预期和实际输出见 [测试报告](test_report.md)。
 
-豆瓣电影公开列表可以读取，但第一条详情请求返回 HTTP 302，采集器随即停止。真实样本文件和真实样本入库尚未交付。导入和浏览器流程使用了测试库内构造的两部电影。Docker Compose 配置通过官方 CLI 校验，实际容器启动暂未验证。本地 PostgreSQL 和运行中的 FastAPI 已用于测试。
+2026 年 12 月 15 日追查确认，电影详情的 HTTP 302 指向豆瓣安全验证。匿名 requests 和全新 Chromium 上下文都遇到同一跳转，获得真实电影 0 部，真实数据集、入库和页面展示尚未交付。采集器已补充同页跳转、访问验证判定、低频浏览器采集和多来源字段解析。本轮与清洗、导入、搜索及详情相关的 3 项 PostgreSQL 回归测试通过。实际 HTTP 响应和 SQL 核查结果见 [数据集核查报告](dataset_import_report.md)。
+
+导入和浏览器流程此前使用了测试库内构造的两部电影。Docker Compose 配置通过官方 CLI 校验，实际容器启动暂未验证。本地 PostgreSQL 和运行中的 FastAPI 已用于测试。
 
 沙箱内首次启动本机 PostgreSQL 和访问包索引失败。获允后在项目专用数据目录启动 PostgreSQL，将依赖保存在项目本地目录，完成实际测试。作者随后手动创建了 GitHub 仓库并提供仓库地址，已记录在报告首行和 README 中。课程 PDF 要求最终报告提交至水杉，当前交付范围为工作区中的报告文件。

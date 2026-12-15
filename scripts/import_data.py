@@ -112,6 +112,14 @@ def import_movies(conn, records):
             """SELECT count(*), count(*) FILTER (
                    WHERE NOT EXISTS (SELECT 1 FROM movie_director md WHERE md.movie_id = m.movie_id)
                       OR NOT EXISTS (SELECT 1 FROM movie_tag mt WHERE mt.movie_id = m.movie_id)
+                      OR EXISTS (
+                          SELECT 1 FROM jsonb_array_elements(m.douban_sample_reviews) AS sample(value)
+                          WHERE jsonb_typeof(sample.value) <> 'object'
+                             OR jsonb_typeof(sample.value -> 'author') IS DISTINCT FROM 'string'
+                             OR jsonb_typeof(sample.value -> 'content') IS DISTINCT FROM 'string'
+                             OR (sample.value ->> 'author') !~ '[^[:space:]]'
+                             OR (sample.value ->> 'content') !~ '[^[:space:]]'
+                      )
                )
                FROM movie m WHERE m.douban_id = ANY(%s)""",
             ([movie["douban_id"] for movie in movies],),

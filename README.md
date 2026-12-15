@@ -52,7 +52,7 @@ $env:DATABASE_URL = 'postgresql://postgres:URL_ENCODED_PASSWORD@127.0.0.1:5432/n
 
 ## 采集、清洗和导入
 
-本次实采读取了公开规则和列表，第一部电影详情返回 HTTP 302，采集器停止，当前仓库没有真实豆瓣样本。页面使用当前 PostgreSQL 数据，因此导入前电影列表为空。测试用的两部构造电影只进入一次性的测试 schema。
+2026 年 12 月 15 日复核时，匿名 requests 和全新 Chromium 上下文访问同一电影详情均被重定向到豆瓣安全验证。本轮采集为 0 部，开发库电影列表为空。测试用的两部构造电影只进入一次性的测试 schema。[采集与 SQL 核查记录](docs/dataset_import_report.md)
 
 公开访问允许时，在项目目录按顺序执行下列命令。本机运行请确保当前终端设置了开发库的 `DATABASE_URL`，并使用虚拟环境中的 Python。每次采集使用新的文件名，保留此前的原始记录。采集器也接受多次传入 `--subject 电影ID`，用显式条目列表代替公开榜单。
 
@@ -62,7 +62,15 @@ python -m scripts.clean_data data/raw/douban.json data/cleaned/douban.json
 python -m scripts.import_data data/cleaned/douban.json
 ```
 
-若使用 Compose，把上述三行的 `python` 换成 `docker compose exec app python`。采集器先检查 `robots.txt`，随后按公开规则和请求间隔访问允许的页面。清洗器验证导演、标签、简介、评分、示例短评、来源及采集时间。导入器检查电影数和跨表关联，输出导入前后计数。外部短评进入 `movie.douban_sample_reviews`，平台评分和短评通过页面新增。
+也可在本机安装标准 Playwright Chromium，通过 `--transport browser` 读取允许公开展示的详情。每次启动全新上下文。
+
+```powershell
+python -m pip install playwright==1.66.0
+python -m playwright install chromium
+python -m scripts.crawl_douban --transport browser --limit 10 --delay 5 --output data/raw/douban-browser.json
+```
+
+若使用 Compose，requests 采集、清洗及导入命令中的 `python` 可以换成 `docker compose exec app python`。两种方式都先检查 `robots.txt`，访问间隔至少 5 秒，仅接受同一目标页面的正常跳转。遇到安全验证、登录要求或拒绝访问时停止，该次已取得的完整记录仍会保存。清洗器验证字段后按豆瓣电影 ID 去重。导入器事务内核对关联和 JSONB 短评，输出导入前后计数。外部短评进入 `movie.douban_sample_reviews`，平台评分和短评通过页面新增。
 
 ## 测试
 
