@@ -16,10 +16,11 @@ def clean_text(value, limit=None):
     return value
 
 
-def external_id(value):
+def external_id(value, *, person=False):
     value = clean_text(value, 32)
-    if not re.fullmatch(r"[0-9]+", value):
-        raise ValueError("invalid Douban ID")
+    pattern = r"(?:[0-9]+|Q[1-9][0-9]*)" if person else r"[0-9]+"
+    if not re.fullmatch(pattern, value):
+        raise ValueError("invalid external ID")
     return value
 
 
@@ -34,8 +35,11 @@ def clean_movie(row):
         raise ValueError("movie must be an object")
     douban_id = external_id(row["douban_id"])
     url = clean_text(row["douban_url"])
-    if url != f"https://movie.douban.com/subject/{douban_id}/":
-        raise ValueError("source URL does not match Douban ID")
+    if url not in {
+        f"https://movie.douban.com/subject/{douban_id}/",
+        f"https://movielens.org/movies/{douban_id}",
+    }:
+        raise ValueError("source URL does not match external movie ID")
     collected = datetime.fromisoformat(clean_text(row["collected_at"]))
     if collected.utcoffset() is None:
         raise ValueError("collection timestamp requires an offset")
@@ -55,7 +59,7 @@ def clean_movie(row):
             raise ValueError("director must be an object")
         name = clean_text(director["name"], 100)
         person_id = director.get("douban_person_id")
-        person_id = external_id(person_id) if person_id is not None else None
+        person_id = external_id(person_id, person=True) if person_id is not None else None
         key = ("id", person_id) if person_id else ("name", name)
         unique_directors.setdefault(key, {"name": name, "douban_person_id": person_id})
     known_names = {d["name"] for d in unique_directors.values() if d["douban_person_id"]}
@@ -110,7 +114,7 @@ def clean_records(records):
 def write_json(path, records):
     path.parent.mkdir(parents=True, exist_ok=True)
     # Preserve existing captures if a command is repeated with the same path.
-    with path.open("x", encoding="utf-8") as output:
+    with path.open("x", encoding="utf-8", newline="\n") as output:
         json.dump(records, output, ensure_ascii=False, indent=2)
         output.write("\n")
 

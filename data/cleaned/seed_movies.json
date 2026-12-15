@@ -1,0 +1,895 @@
+[
+  {
+    "douban_id": "356",
+    "douban_url": "https://movielens.org/movies/356",
+    "title": "Forrest Gump",
+    "release_year": 1994,
+    "summary": "《Forrest Gump》于 1994 年上映，由Robert Zemeckis执导。MovieLens 将其归类为 Comedy、Drama、Romance、War。",
+    "douban_score": "8.3",
+    "douban_rating_count": 329,
+    "collected_at": "2026-12-15T03:11:12.629163+00:00",
+    "directors": [
+      {
+        "name": "Robert Zemeckis",
+        "douban_person_id": "Q187364"
+      }
+    ],
+    "tags": [
+      "Comedy",
+      "Drama",
+      "Romance",
+      "War",
+      "bittersweet",
+      "bubba gump shrimp",
+      "emotional"
+    ],
+    "douban_sample_reviews": [
+      {
+        "author": "演示用户（原创示例）",
+        "content": "演示短评：我会从 Comedy、Drama 的类型特点来讨论《Forrest Gump》，也期待在平台分享观影感受。"
+      }
+    ]
+  },
+  {
+    "douban_id": "318",
+    "douban_url": "https://movielens.org/movies/318",
+    "title": "Shawshank Redemption, The",
+    "release_year": 1994,
+    "summary": "《Shawshank Redemption, The》于 1994 年上映，由Frank Darabont执导。MovieLens 将其归类为 Crime、Drama。",
+    "douban_score": "8.9",
+    "douban_rating_count": 317,
+    "collected_at": "2026-12-15T03:11:12.629163+00:00",
+    "directors": [
+      {
+        "name": "Frank Darabont",
+        "douban_person_id": "Q295445"
+      }
+    ],
+    "tags": [
+      "Crime",
+      "Drama",
+      "morgan freeman",
+      "prison",
+      "stephen king"
+    ],
+    "douban_sample_reviews": [
+      {
+        "author": "演示用户（原创示例）",
+        "content": "演示短评：我会从 Crime、Drama 的类型特点来讨论《Shawshank Redemption, The》，也期待在平台分享观影感受。"
+      }
+    ]
+  },
+  {
+    "douban_id": "296",
+    "douban_url": "https://movielens.org/movies/296",
+    "title": "Pulp Fiction",
+    "release_year": 1994,
+    "summary": "《Pulp Fiction》于 1994 年上映，由Quentin Tarantino执导。MovieLens 将其归类为 Comedy、Crime、Drama、Thriller。",
+    "douban_score": "8.4",
+    "douban_rating_count": 307,
+    "collected_at": "2026-12-15T03:11:12.629163+00:00",
+    "directors": [
+      {
+        "name": "Quentin Tarantino",
+        "douban_person_id": "Q3772"
+      }
+    ],
+    "tags": [
+      "Comedy",
+      "Crime",
+      "Drama",
+      "Thriller",
+      "cult film",
+      "drugs",
+      "good dialogue"
+    ],
+    "douban_sample_reviews": [
+      {
+        "author": "演示用户（原创示例）",
+        "content": "演示短评：我会从 Comedy、Crime 的类型特点来讨论《Pulp Fiction》，也期待在平台分享观影感受。"
+      }
+    ]
+  },
+  {
+    "douban_id": "593",
+    "douban_url": "https://movielens.org/movies/593",
+    "title": "Silence of the Lambs, The",
+    "release_year": 1991,
+    "summary": "《Silence of the Lambs, The》于 1991 年上映，由Jonathan Demme执导。MovieLens 将其归类为 Crime、Horror、Thriller。",
+    "douban_score": "8.3",
+    "douban_rating_count": 279,
+    "collected_at": "2026-12-15T03:11:12.629163+00:00",
+    "directors": [
+      {
+        "name": "Jonathan Demme",
+        "douban_person_id": "Q48987"
+      }
+    ],
+    "tags": [
+      "Crime",
+      "Horror",
+      "Thriller",
+      "disturbing",
+      "drama",
+      "gothic"
+    ],
+    "douban_sample_reviews": [
+      {
+        "author": "演示用户（原创示例）",
+        "content": "演示短评：我会从 Crime、Horror 的类型特点来讨论《Silence of the Lambs, The》，也期待在平台分享观影感受。"
+      }
+    ]
+  },
+  {
+    "douban_id": "2571",
+    "douban_url": "https://movielens.org/movies/2571",
+    "title": "Matrix, The",
+    "release_year": 1999,
+    "summary": "《Matrix, The》于 1999 年上映，由Lilly Wachowski、Lana Wachowski执导。MovieLens 将其归类为 Action、Sci-Fi、Thriller。",
+    "douban_score": "8.4",
+    "douban_rating_count": 278,
+    "collected_at": "2026-12-15T03:11:12.629163+00:00",
+    "directors": [
+      {
+        "name": "Lilly Wachowski",
+        "douban_person_id": "Q9544977"
+      },
+      {
+        "name": "Lana Wachowski",
+        "douban_person_id": "Q9545711"
+      }
+    ],
+    "tags": [
+      "Action",
+      "Sci-Fi",
+      "Thriller",
+      "alternate universe",
+      "martial arts",
+      "philosophy"
+    ],
+    "douban_sample_reviews": [
+      {
+        "author": "演示用户（原创示例）",
+        "content": "演示短评：我会从 Action、Sci-Fi 的类型特点来讨论《Matrix, The》，也期待在平台分享观影感受。"
+      }
+    ]
+  },
+  {
+    "douban_id": "260",
+    "douban_url": "https://movielens.org/movies/260",
+    "title": "Star Wars: Episode IV - A New Hope",
+    "release_year": 1977,
+    "summary": "《Star Wars: Episode IV - A New Hope》于 1977 年上映，由George Lucas执导。MovieLens 将其归类为 Action、Adventure、Sci-Fi。",
+    "douban_score": "8.5",
+    "douban_rating_count": 251,
+    "collected_at": "2026-12-15T03:11:12.629163+00:00",
+    "directors": [
+      {
+        "name": "George Lucas",
+        "douban_person_id": "Q38222"
+      }
+    ],
+    "tags": [
+      "Action",
+      "Adventure",
+      "Sci-Fi",
+      "classic sci-fi",
+      "sci-fi",
+      "classic"
+    ],
+    "douban_sample_reviews": [
+      {
+        "author": "演示用户（原创示例）",
+        "content": "演示短评：我会从 Action、Adventure 的类型特点来讨论《Star Wars: Episode IV - A New Hope》，也期待在平台分享观影感受。"
+      }
+    ]
+  },
+  {
+    "douban_id": "480",
+    "douban_url": "https://movielens.org/movies/480",
+    "title": "Jurassic Park",
+    "release_year": 1993,
+    "summary": "《Jurassic Park》于 1993 年上映，由Steven Spielberg执导。MovieLens 将其归类为 Action、Adventure、Sci-Fi、Thriller。",
+    "douban_score": "7.5",
+    "douban_rating_count": 238,
+    "collected_at": "2026-12-15T03:11:12.629163+00:00",
+    "directors": [
+      {
+        "name": "Steven Spielberg",
+        "douban_person_id": "Q8877"
+      }
+    ],
+    "tags": [
+      "Action",
+      "Adventure",
+      "Sci-Fi",
+      "Thriller",
+      "dinosaur"
+    ],
+    "douban_sample_reviews": [
+      {
+        "author": "演示用户（原创示例）",
+        "content": "演示短评：我会从 Action、Adventure 的类型特点来讨论《Jurassic Park》，也期待在平台分享观影感受。"
+      }
+    ]
+  },
+  {
+    "douban_id": "110",
+    "douban_url": "https://movielens.org/movies/110",
+    "title": "Braveheart",
+    "release_year": 1995,
+    "summary": "《Braveheart》于 1995 年上映，由Mel Gibson执导。MovieLens 将其归类为 Action、Drama、War。",
+    "douban_score": "8.1",
+    "douban_rating_count": 237,
+    "collected_at": "2026-12-15T03:11:12.629163+00:00",
+    "directors": [
+      {
+        "name": "Mel Gibson",
+        "douban_person_id": "Q42229"
+      }
+    ],
+    "tags": [
+      "Action",
+      "Drama",
+      "War",
+      "beautiful scenery",
+      "epic",
+      "historical"
+    ],
+    "douban_sample_reviews": [
+      {
+        "author": "演示用户（原创示例）",
+        "content": "演示短评：我会从 Action、Drama 的类型特点来讨论《Braveheart》，也期待在平台分享观影感受。"
+      }
+    ]
+  },
+  {
+    "douban_id": "589",
+    "douban_url": "https://movielens.org/movies/589",
+    "title": "Terminator 2: Judgment Day",
+    "release_year": 1991,
+    "summary": "《Terminator 2: Judgment Day》于 1991 年上映，由James Cameron执导。MovieLens 将其归类为 Action、Sci-Fi。",
+    "douban_score": "7.9",
+    "douban_rating_count": 224,
+    "collected_at": "2026-12-15T03:11:12.629163+00:00",
+    "directors": [
+      {
+        "name": "James Cameron",
+        "douban_person_id": "Q42574"
+      }
+    ],
+    "tags": [
+      "Action",
+      "Sci-Fi",
+      "apocalypse",
+      "arnold schwarzenegger",
+      "nuclear war"
+    ],
+    "douban_sample_reviews": [
+      {
+        "author": "演示用户（原创示例）",
+        "content": "演示短评：我会从 Action、Sci-Fi 的类型特点来讨论《Terminator 2: Judgment Day》，也期待在平台分享观影感受。"
+      }
+    ]
+  },
+  {
+    "douban_id": "527",
+    "douban_url": "https://movielens.org/movies/527",
+    "title": "Schindler's List",
+    "release_year": 1993,
+    "summary": "《Schindler's List》于 1993 年上映，由Steven Spielberg执导。MovieLens 将其归类为 Drama、War。",
+    "douban_score": "8.5",
+    "douban_rating_count": 220,
+    "collected_at": "2026-12-15T03:11:12.629163+00:00",
+    "directors": [
+      {
+        "name": "Steven Spielberg",
+        "douban_person_id": "Q8877"
+      }
+    ],
+    "tags": [
+      "Drama",
+      "War",
+      "holocaust",
+      "based on a true story",
+      "biography"
+    ],
+    "douban_sample_reviews": [
+      {
+        "author": "演示用户（原创示例）",
+        "content": "演示短评：我会从 Drama、War 的类型特点来讨论《Schindler's List》，也期待在平台分享观影感受。"
+      }
+    ]
+  },
+  {
+    "douban_id": "2959",
+    "douban_url": "https://movielens.org/movies/2959",
+    "title": "Fight Club",
+    "release_year": 1999,
+    "summary": "《Fight Club》于 1999 年上映，由David Fincher执导。MovieLens 将其归类为 Action、Crime、Drama、Thriller。",
+    "douban_score": "8.5",
+    "douban_rating_count": 218,
+    "collected_at": "2026-12-15T03:11:12.629163+00:00",
+    "directors": [
+      {
+        "name": "David Fincher",
+        "douban_person_id": "Q184903"
+      }
+    ],
+    "tags": [
+      "Action",
+      "Crime",
+      "Drama",
+      "Thriller",
+      "dark comedy",
+      "psychology",
+      "thought-provoking"
+    ],
+    "douban_sample_reviews": [
+      {
+        "author": "演示用户（原创示例）",
+        "content": "演示短评：我会从 Action、Crime 的类型特点来讨论《Fight Club》，也期待在平台分享观影感受。"
+      }
+    ]
+  },
+  {
+    "douban_id": "1",
+    "douban_url": "https://movielens.org/movies/1",
+    "title": "Toy Story",
+    "release_year": 1995,
+    "summary": "《Toy Story》于 1995 年上映，由John Lasseter执导。MovieLens 将其归类为 Adventure、Animation、Children、Comedy、Fantasy。",
+    "douban_score": "7.8",
+    "douban_rating_count": 215,
+    "collected_at": "2026-12-15T03:11:12.629163+00:00",
+    "directors": [
+      {
+        "name": "John Lasseter",
+        "douban_person_id": "Q269214"
+      }
+    ],
+    "tags": [
+      "Adventure",
+      "Animation",
+      "Children",
+      "Comedy",
+      "Fantasy",
+      "pixar",
+      "fun"
+    ],
+    "douban_sample_reviews": [
+      {
+        "author": "演示用户（原创示例）",
+        "content": "演示短评：我会从 Adventure、Animation 的类型特点来讨论《Toy Story》，也期待在平台分享观影感受。"
+      }
+    ]
+  },
+  {
+    "douban_id": "1196",
+    "douban_url": "https://movielens.org/movies/1196",
+    "title": "Star Wars: Episode V - The Empire Strikes Back",
+    "release_year": 1980,
+    "summary": "《Star Wars: Episode V - The Empire Strikes Back》于 1980 年上映，由Irvin Kershner执导。MovieLens 将其归类为 Action、Adventure、Sci-Fi。",
+    "douban_score": "8.4",
+    "douban_rating_count": 211,
+    "collected_at": "2026-12-15T03:11:12.629163+00:00",
+    "directors": [
+      {
+        "name": "Irvin Kershner",
+        "douban_person_id": "Q119348"
+      }
+    ],
+    "tags": [
+      "Action",
+      "Adventure",
+      "Sci-Fi",
+      "classic",
+      "george lucas",
+      "harrison ford"
+    ],
+    "douban_sample_reviews": [
+      {
+        "author": "演示用户（原创示例）",
+        "content": "演示短评：我会从 Action、Adventure 的类型特点来讨论《Star Wars: Episode V - The Empire Strikes Back》，也期待在平台分享观影感受。"
+      }
+    ]
+  },
+  {
+    "douban_id": "50",
+    "douban_url": "https://movielens.org/movies/50",
+    "title": "Usual Suspects, The",
+    "release_year": 1995,
+    "summary": "《Usual Suspects, The》于 1995 年上映，由Bryan Singer执导。MovieLens 将其归类为 Crime、Mystery、Thriller。",
+    "douban_score": "8.5",
+    "douban_rating_count": 204,
+    "collected_at": "2026-12-15T03:11:12.629163+00:00",
+    "directors": [
+      {
+        "name": "Bryan Singer",
+        "douban_person_id": "Q220751"
+      }
+    ],
+    "tags": [
+      "Crime",
+      "Mystery",
+      "Thriller",
+      "heist",
+      "mindfuck",
+      "suspense"
+    ],
+    "douban_sample_reviews": [
+      {
+        "author": "演示用户（原创示例）",
+        "content": "演示短评：我会从 Crime、Mystery 的类型特点来讨论《Usual Suspects, The》，也期待在平台分享观影感受。"
+      }
+    ]
+  },
+  {
+    "douban_id": "2858",
+    "douban_url": "https://movielens.org/movies/2858",
+    "title": "American Beauty",
+    "release_year": 1999,
+    "summary": "《American Beauty》于 1999 年上映，由Sam Mendes执导。MovieLens 将其归类为 Drama、Romance。",
+    "douban_score": "8.1",
+    "douban_rating_count": 204,
+    "collected_at": "2026-12-15T03:11:12.629163+00:00",
+    "directors": [
+      {
+        "name": "Sam Mendes",
+        "douban_person_id": "Q223233"
+      }
+    ],
+    "tags": [
+      "Drama",
+      "Romance"
+    ],
+    "douban_sample_reviews": [
+      {
+        "author": "演示用户（原创示例）",
+        "content": "演示短评：我会从 Drama、Romance 的类型特点来讨论《American Beauty》，也期待在平台分享观影感受。"
+      }
+    ]
+  },
+  {
+    "douban_id": "47",
+    "douban_url": "https://movielens.org/movies/47",
+    "title": "Seven (a.k.a. Se7en)",
+    "release_year": 1995,
+    "summary": "《Seven (a.k.a. Se7en)》于 1995 年上映，由David Fincher执导。MovieLens 将其归类为 Mystery、Thriller。",
+    "douban_score": "8.0",
+    "douban_rating_count": 203,
+    "collected_at": "2026-12-15T03:11:12.629163+00:00",
+    "directors": [
+      {
+        "name": "David Fincher",
+        "douban_person_id": "Q184903"
+      }
+    ],
+    "tags": [
+      "Mystery",
+      "Thriller",
+      "mystery",
+      "serial killer",
+      "twist ending"
+    ],
+    "douban_sample_reviews": [
+      {
+        "author": "演示用户（原创示例）",
+        "content": "演示短评：我会从 Mystery、Thriller 的类型特点来讨论《Seven (a.k.a. Se7en)》，也期待在平台分享观影感受。"
+      }
+    ]
+  },
+  {
+    "douban_id": "780",
+    "douban_url": "https://movielens.org/movies/780",
+    "title": "Independence Day (a.k.a. ID4)",
+    "release_year": 1996,
+    "summary": "《Independence Day (a.k.a. ID4)》于 1996 年上映，由Roland Emmerich执导。MovieLens 将其归类为 Action、Adventure、Sci-Fi、Thriller。",
+    "douban_score": "6.9",
+    "douban_rating_count": 202,
+    "collected_at": "2026-12-15T03:11:12.629163+00:00",
+    "directors": [
+      {
+        "name": "Roland Emmerich",
+        "douban_person_id": "Q60100"
+      }
+    ],
+    "tags": [
+      "Action",
+      "Adventure",
+      "Sci-Fi",
+      "Thriller",
+      "aliens"
+    ],
+    "douban_sample_reviews": [
+      {
+        "author": "演示用户（原创示例）",
+        "content": "演示短评：我会从 Action、Adventure 的类型特点来讨论《Independence Day (a.k.a. ID4)》，也期待在平台分享观影感受。"
+      }
+    ]
+  },
+  {
+    "douban_id": "150",
+    "douban_url": "https://movielens.org/movies/150",
+    "title": "Apollo 13",
+    "release_year": 1995,
+    "summary": "《Apollo 13》于 1995 年上映，由Ron Howard执导。MovieLens 将其归类为 Adventure、Drama、IMAX。",
+    "douban_score": "7.7",
+    "douban_rating_count": 201,
+    "collected_at": "2026-12-15T03:11:12.629163+00:00",
+    "directors": [
+      {
+        "name": "Ron Howard",
+        "douban_person_id": "Q103646"
+      }
+    ],
+    "tags": [
+      "Adventure",
+      "Drama",
+      "IMAX",
+      "moon",
+      "nasa",
+      "space"
+    ],
+    "douban_sample_reviews": [
+      {
+        "author": "演示用户（原创示例）",
+        "content": "演示短评：我会从 Adventure、Drama 的类型特点来讨论《Apollo 13》，也期待在平台分享观影感受。"
+      }
+    ]
+  },
+  {
+    "douban_id": "1198",
+    "douban_url": "https://movielens.org/movies/1198",
+    "title": "Raiders of the Lost Ark (Indiana Jones and the Raiders of the Lost Ark)",
+    "release_year": 1981,
+    "summary": "《Raiders of the Lost Ark (Indiana Jones and the Raiders of the Lost Ark)》于 1981 年上映，由Steven Spielberg执导。MovieLens 将其归类为 Action、Adventure。",
+    "douban_score": "8.4",
+    "douban_rating_count": 200,
+    "collected_at": "2026-12-15T03:11:12.629163+00:00",
+    "directors": [
+      {
+        "name": "Steven Spielberg",
+        "douban_person_id": "Q8877"
+      }
+    ],
+    "tags": [
+      "Action",
+      "Adventure",
+      "archaeology",
+      "indiana jones",
+      "adventure"
+    ],
+    "douban_sample_reviews": [
+      {
+        "author": "演示用户（原创示例）",
+        "content": "演示短评：我会从 Action、Adventure 的类型特点来讨论《Raiders of the Lost Ark (Indiana Jones and the Raiders of the Lost Ark)》，也期待在平台分享观影感受。"
+      }
+    ]
+  },
+  {
+    "douban_id": "4993",
+    "douban_url": "https://movielens.org/movies/4993",
+    "title": "Lord of the Rings: The Fellowship of the Ring, The",
+    "release_year": 2001,
+    "summary": "《Lord of the Rings: The Fellowship of the Ring, The》于 2001 年上映，由Peter Jackson执导。MovieLens 将其归类为 Adventure、Fantasy。",
+    "douban_score": "8.2",
+    "douban_rating_count": 198,
+    "collected_at": "2026-12-15T03:11:12.629163+00:00",
+    "directors": [
+      {
+        "name": "Peter Jackson",
+        "douban_person_id": "Q4465"
+      }
+    ],
+    "tags": [
+      "Adventure",
+      "Fantasy",
+      "fantasy",
+      "high fantasy",
+      "magic"
+    ],
+    "douban_sample_reviews": [
+      {
+        "author": "演示用户（原创示例）",
+        "content": "演示短评：我会从 Adventure、Fantasy 的类型特点来讨论《Lord of the Rings: The Fellowship of the Ring, The》，也期待在平台分享观影感受。"
+      }
+    ]
+  },
+  {
+    "douban_id": "1210",
+    "douban_url": "https://movielens.org/movies/1210",
+    "title": "Star Wars: Episode VI - Return of the Jedi",
+    "release_year": 1983,
+    "summary": "《Star Wars: Episode VI - Return of the Jedi》于 1983 年上映，由Richard Marquand执导。MovieLens 将其归类为 Action、Adventure、Sci-Fi。",
+    "douban_score": "8.3",
+    "douban_rating_count": 196,
+    "collected_at": "2026-12-15T03:11:12.629163+00:00",
+    "directors": [
+      {
+        "name": "Richard Marquand",
+        "douban_person_id": "Q471402"
+      }
+    ],
+    "tags": [
+      "Action",
+      "Adventure",
+      "Sci-Fi",
+      "darth vader",
+      "luke skywalker",
+      "space opera"
+    ],
+    "douban_sample_reviews": [
+      {
+        "author": "演示用户（原创示例）",
+        "content": "演示短评：我会从 Action、Adventure 的类型特点来讨论《Star Wars: Episode VI - Return of the Jedi》，也期待在平台分享观影感受。"
+      }
+    ]
+  },
+  {
+    "douban_id": "858",
+    "douban_url": "https://movielens.org/movies/858",
+    "title": "Godfather, The",
+    "release_year": 1972,
+    "summary": "《Godfather, The》于 1972 年上映，由Francis Ford Coppola执导。MovieLens 将其归类为 Crime、Drama。",
+    "douban_score": "8.6",
+    "douban_rating_count": 192,
+    "collected_at": "2026-12-15T03:11:12.629163+00:00",
+    "directors": [
+      {
+        "name": "Francis Ford Coppola",
+        "douban_person_id": "Q56094"
+      }
+    ],
+    "tags": [
+      "Crime",
+      "Drama",
+      "mafia"
+    ],
+    "douban_sample_reviews": [
+      {
+        "author": "演示用户（原创示例）",
+        "content": "演示短评：我会从 Crime、Drama 的类型特点来讨论《Godfather, The》，也期待在平台分享观影感受。"
+      }
+    ]
+  },
+  {
+    "douban_id": "457",
+    "douban_url": "https://movielens.org/movies/457",
+    "title": "Fugitive, The",
+    "release_year": 1993,
+    "summary": "《Fugitive, The》于 1993 年上映，由Andrew Davis执导。MovieLens 将其归类为 Thriller。",
+    "douban_score": "8.0",
+    "douban_rating_count": 190,
+    "collected_at": "2026-12-15T03:11:12.629163+00:00",
+    "directors": [
+      {
+        "name": "Andrew Davis",
+        "douban_person_id": "Q504461"
+      }
+    ],
+    "tags": [
+      "Thriller",
+      "based on a tv show"
+    ],
+    "douban_sample_reviews": [
+      {
+        "author": "演示用户（原创示例）",
+        "content": "演示短评：我会从 Thriller 的类型特点来讨论《Fugitive, The》，也期待在平台分享观影感受。"
+      }
+    ]
+  },
+  {
+    "douban_id": "592",
+    "douban_url": "https://movielens.org/movies/592",
+    "title": "Batman",
+    "release_year": 1989,
+    "summary": "《Batman》于 1989 年上映，由Tim Burton执导。MovieLens 将其归类为 Action、Crime、Thriller。",
+    "douban_score": "6.9",
+    "douban_rating_count": 189,
+    "collected_at": "2026-12-15T03:11:12.629163+00:00",
+    "directors": [
+      {
+        "name": "Tim Burton",
+        "douban_person_id": "Q56008"
+      }
+    ],
+    "tags": [
+      "Action",
+      "Crime",
+      "Thriller",
+      "superhero"
+    ],
+    "douban_sample_reviews": [
+      {
+        "author": "演示用户（原创示例）",
+        "content": "演示短评：我会从 Action、Crime 的类型特点来讨论《Batman》，也期待在平台分享观影感受。"
+      }
+    ]
+  },
+  {
+    "douban_id": "2028",
+    "douban_url": "https://movielens.org/movies/2028",
+    "title": "Saving Private Ryan",
+    "release_year": 1998,
+    "summary": "《Saving Private Ryan》于 1998 年上映，由Steven Spielberg执导。MovieLens 将其归类为 Action、Drama、War。",
+    "douban_score": "8.3",
+    "douban_rating_count": 188,
+    "collected_at": "2026-12-15T03:11:12.629163+00:00",
+    "directors": [
+      {
+        "name": "Steven Spielberg",
+        "douban_person_id": "Q8877"
+      }
+    ],
+    "tags": [
+      "Action",
+      "Drama",
+      "War",
+      "world war ii"
+    ],
+    "douban_sample_reviews": [
+      {
+        "author": "演示用户（原创示例）",
+        "content": "演示短评：我会从 Action、Drama 的类型特点来讨论《Saving Private Ryan》，也期待在平台分享观影感受。"
+      }
+    ]
+  },
+  {
+    "douban_id": "5952",
+    "douban_url": "https://movielens.org/movies/5952",
+    "title": "Lord of the Rings: The Two Towers, The",
+    "release_year": 2002,
+    "summary": "《Lord of the Rings: The Two Towers, The》于 2002 年上映，由Peter Jackson执导。MovieLens 将其归类为 Adventure、Fantasy。",
+    "douban_score": "8.0",
+    "douban_rating_count": 188,
+    "collected_at": "2026-12-15T03:11:12.629163+00:00",
+    "directors": [
+      {
+        "name": "Peter Jackson",
+        "douban_person_id": "Q4465"
+      }
+    ],
+    "tags": [
+      "Adventure",
+      "Fantasy",
+      "myth",
+      "tolkein"
+    ],
+    "douban_sample_reviews": [
+      {
+        "author": "演示用户（原创示例）",
+        "content": "演示短评：我会从 Adventure、Fantasy 的类型特点来讨论《Lord of the Rings: The Two Towers, The》，也期待在平台分享观影感受。"
+      }
+    ]
+  },
+  {
+    "douban_id": "7153",
+    "douban_url": "https://movielens.org/movies/7153",
+    "title": "Lord of the Rings: The Return of the King, The",
+    "release_year": 2003,
+    "summary": "《Lord of the Rings: The Return of the King, The》于 2003 年上映，由Peter Jackson执导。MovieLens 将其归类为 Action、Adventure、Drama、Fantasy。",
+    "douban_score": "8.2",
+    "douban_rating_count": 185,
+    "collected_at": "2026-12-15T03:11:12.629163+00:00",
+    "directors": [
+      {
+        "name": "Peter Jackson",
+        "douban_person_id": "Q4465"
+      }
+    ],
+    "tags": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Fantasy",
+      "adventure",
+      "ensemble cast",
+      "fantasy"
+    ],
+    "douban_sample_reviews": [
+      {
+        "author": "演示用户（原创示例）",
+        "content": "演示短评：我会从 Action、Adventure 的类型特点来讨论《Lord of the Rings: The Return of the King, The》，也期待在平台分享观影感受。"
+      }
+    ]
+  },
+  {
+    "douban_id": "588",
+    "douban_url": "https://movielens.org/movies/588",
+    "title": "Aladdin",
+    "release_year": 1992,
+    "summary": "《Aladdin》于 1992 年上映，由John Musker、Ron Clements执导。MovieLens 将其归类为 Adventure、Animation、Children、Comedy、Musical。",
+    "douban_score": "7.6",
+    "douban_rating_count": 183,
+    "collected_at": "2026-12-15T03:11:12.629163+00:00",
+    "directors": [
+      {
+        "name": "John Musker",
+        "douban_person_id": "Q735440"
+      },
+      {
+        "name": "Ron Clements",
+        "douban_person_id": "Q930209"
+      }
+    ],
+    "tags": [
+      "Adventure",
+      "Animation",
+      "Children",
+      "Comedy",
+      "Musical",
+      "disney"
+    ],
+    "douban_sample_reviews": [
+      {
+        "author": "演示用户（原创示例）",
+        "content": "演示短评：我会从 Adventure、Animation 的类型特点来讨论《Aladdin》，也期待在平台分享观影感受。"
+      }
+    ]
+  },
+  {
+    "douban_id": "608",
+    "douban_url": "https://movielens.org/movies/608",
+    "title": "Fargo",
+    "release_year": 1996,
+    "summary": "《Fargo》于 1996 年上映，由Joel Coen、Ethan Coen执导。MovieLens 将其归类为 Comedy、Crime、Drama、Thriller。",
+    "douban_score": "8.2",
+    "douban_rating_count": 181,
+    "collected_at": "2026-12-15T03:11:12.629163+00:00",
+    "directors": [
+      {
+        "name": "Joel Coen",
+        "douban_person_id": "Q13595311"
+      },
+      {
+        "name": "Ethan Coen",
+        "douban_person_id": "Q13595531"
+      }
+    ],
+    "tags": [
+      "Comedy",
+      "Crime",
+      "Drama",
+      "Thriller",
+      "based on a true story",
+      "coen brothers",
+      "dark comedy"
+    ],
+    "douban_sample_reviews": [
+      {
+        "author": "演示用户（原创示例）",
+        "content": "演示短评：我会从 Comedy、Crime 的类型特点来讨论《Fargo》，也期待在平台分享观影感受。"
+      }
+    ]
+  },
+  {
+    "douban_id": "2762",
+    "douban_url": "https://movielens.org/movies/2762",
+    "title": "Sixth Sense, The",
+    "release_year": 1999,
+    "summary": "《Sixth Sense, The》于 1999 年上映，由M. Night Shyamalan执导。MovieLens 将其归类为 Drama、Horror、Mystery。",
+    "douban_score": "7.8",
+    "douban_rating_count": 179,
+    "collected_at": "2026-12-15T03:11:12.629163+00:00",
+    "directors": [
+      {
+        "name": "M. Night Shyamalan",
+        "douban_person_id": "Q51489"
+      }
+    ],
+    "tags": [
+      "Drama",
+      "Horror",
+      "Mystery",
+      "ghosts",
+      "atmospheric",
+      "bruce willis"
+    ],
+    "douban_sample_reviews": [
+      {
+        "author": "演示用户（原创示例）",
+        "content": "演示短评：我会从 Drama、Horror 的类型特点来讨论《Sixth Sense, The》，也期待在平台分享观影感受。"
+      }
+    ]
+  }
+]

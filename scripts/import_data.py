@@ -72,6 +72,11 @@ def import_movies(conn, records):
         conn.execute("SELECT pg_advisory_xact_lock(2049913501)")
         before = counts(conn)
         for movie in movies:
+            existing = conn.execute(
+                "SELECT douban_url FROM movie WHERE douban_id = %s", (movie["douban_id"],)
+            ).fetchone()
+            if existing and existing[0] != movie["douban_url"]:
+                raise ValueError("external movie ID is already used by a different source")
             values = movie | {
                 "douban_sample_reviews": Jsonb(movie["douban_sample_reviews"]),
                 "douban_score": Decimal(movie["douban_score"]),

@@ -52,7 +52,22 @@ $env:DATABASE_URL = 'postgresql://postgres:URL_ENCODED_PASSWORD@127.0.0.1:5432/n
 
 ## 采集、清洗和导入
 
-2026 年 12 月 15 日复核时，匿名 requests 和全新 Chromium 上下文访问同一电影详情均被重定向到豆瓣安全验证。本轮采集为 0 部，开发库电影列表为空。测试用的两部构造电影只进入一次性的测试 schema。[采集与 SQL 核查记录](docs/dataset_import_report.md)
+初始数据现采用 MovieLens Latest Small 与 Wikidata，已导入 30 部电影。导演按 MovieLens 的 IMDb ID 对应 Wikidata P345、P57。简介采用年份、类型和导演编写，短评作者标为“演示用户（原创示例）”。[导入与浏览器验证](docs/dataset_import_report.md)
+
+新部署可直接导入仓库内的清洗样例。如需重建，运行构建脚本至新的输出目录，再导入。
+
+```powershell
+python -m scripts.import_data data/cleaned/seed_movies.json
+# 从官方原始数据重建至新目录
+python -m scripts.build_movielens --count 30 --output-dir data/cleaned/rebuilt
+python -m scripts.import_data data/cleaned/rebuilt/seed_movies.json
+```
+
+Compose 导入命令为 `docker compose exec app python -m scripts.import_data data/cleaned/seed_movies.json`。构建脚本保存官方 ZIP、CSV、许可和逐片来源清单。既有 `douban_*` 字段按本次授权保存 MovieLens ID、URL、评分及人数。外部均分为 MovieLens 平均分乘以 2，采用 ROUND_HALF_UP 保留一位小数，人数为不同评分用户数。平台评分通过独立视图计算。
+
+样例和衍生数据遵循 MovieLens 原条款，商业或营利用途须先取得 GroupLens 许可，分发时须保留条款并致谢。完整条款与引用见 [官方原始 README](data/MOVIELENS_README.txt)。Wikidata 结构化数据采用 CC0。[MovieLens 官方说明](https://files.grouplens.org/datasets/movielens/ml-latest-small-README.html) [Wikidata 许可](https://www.wikidata.org/wiki/Wikidata:Licensing)
+
+下面的豆瓣采集器保留供检查既有实现。当前交付样例使用上面的 MovieLens 流程。
 
 公开访问允许时，在项目目录按顺序执行下列命令。本机运行请确保当前终端设置了开发库的 `DATABASE_URL`，并使用虚拟环境中的 Python。每次采集使用新的文件名，保留此前的原始记录。采集器也接受多次传入 `--subject 电影ID`，用显式条目列表代替公开榜单。
 

@@ -124,7 +124,7 @@ async function browserMovies() {
     label("标签", select("tag_id", [["", "全部标签"], ...tags.map(t => [t.tag_id, t.tag_name])], state.tag)),
   ], "inline");
   const cards = movies.map((movie) => panel(
-    el("h3", {}, movieLink(movie)), paragraph(`${movie.release_year} 年 · 豆瓣 ${movie.douban_score} / 10`, "muted"),
+    el("h3", {}, movieLink(movie)), paragraph(`${movie.release_year} 年 · 外部评分 ${movie.douban_score} / 10`, "muted"),
     paragraph(movie.rating_count ? `平台 ${movie.average_rating} / 5 · ${movie.rating_count} 人评分` : "平台暂无评分"),
   ));
   const movePage = (delta) => async () => { state.offset += delta; await render(); };
@@ -187,8 +187,10 @@ function movieActions(movie) {
 
 async function movieDetails(id) {
   const movie = await api("/movies/" + id);
+  const fromMovieLens = movie.douban_url === `https://movielens.org/movies/${movie.douban_id}`;
   const source = movie.douban_url === `https://movie.douban.com/subject/${movie.douban_id}/`
-    && /^\d+$/.test(movie.douban_id) ? link(movie.douban_url, "豆瓣来源") : null;
+    && /^\d+$/.test(movie.douban_id) ? link(movie.douban_url, "豆瓣来源")
+      : fromMovieLens && /^\d+$/.test(movie.douban_id) ? link(movie.douban_url, "MovieLens 来源") : null;
   return [
     link("#movies", "返回电影列表"), heading(movie.title),
     paragraph(`${movie.release_year} 年 · 导演 ${movie.directors.map(d => d.name).join("、")}`),
@@ -207,7 +209,8 @@ async function movieDetails(id) {
         )),
       ),
     ], "暂无平台短评"),
-    el("h2", {}, "豆瓣初始评分与示例短评"),
+    el("h2", {}, fromMovieLens ? "MovieLens 初始评分与原创演示短评" : "豆瓣初始评分与示例短评"),
+    fromMovieLens && paragraph("初始分为 MovieLens 数据集均分乘以 2，满分 10。演示短评由项目原创。", "muted"),
     paragraph(`${movie.douban_score} / 10${movie.douban_rating_count == null ? "" : " · " + movie.douban_rating_count + " 人评分"}`),
     source,
     rows(movie.douban_sample_reviews, review => [el("strong", {}, review.author), paragraph(review.content)]),

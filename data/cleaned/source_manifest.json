@@ -1,0 +1,1389 @@
+{
+  "built_at": "2026-12-15T03:11:12.629163+00:00",
+  "movielens_download": {
+    "url": "https://files.grouplens.org/datasets/movielens/ml-latest-small.zip",
+    "downloaded_at": "2026-12-15T03:08:22.814669+00:00",
+    "sha256": "696d65a3dfceac7c45750ad32df2c259311949efec81f0f144fdfb91ebc9e436"
+  },
+  "dataset_terms": "MovieLens original README.txt retained in data/MOVIELENS_README.txt",
+  "citation": "F. Maxwell Harper and Joseph A. Konstan. 2015. The MovieLens Datasets: History and Context. DOI 10.1145/2827872",
+  "wikidata_license": "CC0",
+  "metadata_endpoint": "https://query.wikidata.org/sparql",
+  "metadata_query": "SELECT ?imdb ?film ?filmLabel ?director ?directorLabel WHERE {\n VALUES ?imdb { \"tt0109830\" \"tt0111161\" \"tt0110912\" \"tt0102926\" \"tt0133093\" \"tt0076759\" \"tt0107290\" \"tt0112573\" \"tt0103064\" \"tt0108052\" \"tt0137523\" \"tt0114709\" \"tt0080684\" \"tt0114814\" \"tt0169547\" \"tt0114369\" \"tt0116629\" \"tt0112384\" \"tt0082971\" \"tt0120737\" \"tt0086190\" \"tt0068646\" \"tt0106977\" \"tt0096895\" \"tt0120815\" \"tt0167261\" \"tt0167260\" \"tt0103639\" \"tt0116282\" \"tt0167404\" \"tt0111503\" \"tt0114746\" \"tt0110357\" \"tt0111257\" \"tt0088763\" \"tt0172495\" \"tt0126029\" \"tt0119654\" \"tt0099348\" \"tt0117060\" \"tt0109040\" \"tt0209144\" \"tt0110475\" \"tt0325980\" \"tt0468569\" \"tt0101414\" \"tt0078748\" \"tt0095016\" \"tt0112864\" \"tt0107614\" \"tt0107048\" \"tt1375666\" \"tt0093779\" \"tt0119217\" \"tt0266543\" \"tt0111282\" \"tt0097576\" \"tt0120338\" \"tt0120915\" \"tt0112462\" \"tt0071853\" \"tt0100405\" \"tt0109686\" \"tt0110413\" \"tt0073486\" }\n ?film wdt:P345 ?imdb; wdt:P57 ?director.\n SERVICE wikibase:label { bd:serviceParam wikibase:language \"en\". }\n}",
+  "metadata_sha256": "1b7b57fc50196aeaac45330e8a0751314ea084c8bfb0b4a985570ef7be94aa8a",
+  "metadata_local_capture_time": "2026-12-15T03:11:12.625611+00:00",
+  "file_sha256": {
+    "movies.csv": "5a5f32dd9bb3797b8e728a1b98958789d2b13f294a69fdfbc5727f8a9611aa07",
+    "ratings.csv": "aa289ca83157595d0df6aea1be6a4ded676ddc4385472e8313a8ed9805352646",
+    "tags.csv": "92a9f8bb7916dceef6151209845788c3643f794dfa79d1feaec7121b5960399d",
+    "links.csv": "97ad18e4e56a09363c65676b6cb3482ce3e2cea2372a24620c1599c843325f31"
+  },
+  "score_rule": "ROUND_HALF_UP(2 * SUM(rating) / COUNT(DISTINCT userId), 1 decimal)",
+  "selection_rule": "Highest rating-user counts first, numeric movieId tie-break, exact IMDb match with named director",
+  "skipped": [],
+  "movies": [
+    {
+      "movieId": "356",
+      "imdbId": "tt0109830",
+      "tmdbId": "13",
+      "movie_source": "movies.csv",
+      "movie_url": "https://movielens.org/movies/356",
+      "original_title": "Forrest Gump (1994)",
+      "wikidata_movie": "http://www.wikidata.org/entity/Q134773",
+      "matching_rule": "Exact IMDb ID from links.csv, Wikidata P345; director P57",
+      "directors": [
+        {
+          "wikidata_id": "Q187364",
+          "name": "Robert Zemeckis",
+          "source": "https://www.wikidata.org/wiki/Q187364"
+        }
+      ],
+      "rating_source": "ratings.csv",
+      "rating_sum_5_scale": "1370.0",
+      "rating_users": 329,
+      "mean_5_scale": "4.164133738601823708206686930",
+      "score_10_scale": "8.3",
+      "rating_timestamp_min": 832695327,
+      "rating_timestamp_max": 1535709659,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "War"
+      ],
+      "user_tags": {
+        "shrimp": 1,
+        "vietnam": 1,
+        "bubba gump shrimp": 1,
+        "lieutenant dan": 1,
+        "stupid is as stupid does": 1,
+        "bittersweet": 1,
+        "emotional": 1,
+        "heartwarming": 1,
+        "touching": 1
+      },
+      "summary_rule": "Original factual introduction using verified year, genres and directors",
+      "sample_reviews": "Original generated demonstration text; author explicitly marked as demo"
+    },
+    {
+      "movieId": "318",
+      "imdbId": "tt0111161",
+      "tmdbId": "278",
+      "movie_source": "movies.csv",
+      "movie_url": "https://movielens.org/movies/318",
+      "original_title": "Shawshank Redemption, The (1994)",
+      "wikidata_movie": "http://www.wikidata.org/entity/Q172241",
+      "matching_rule": "Exact IMDb ID from links.csv, Wikidata P345; director P57",
+      "directors": [
+        {
+          "wikidata_id": "Q295445",
+          "name": "Frank Darabont",
+          "source": "https://www.wikidata.org/wiki/Q295445"
+        }
+      ],
+      "rating_source": "ratings.csv",
+      "rating_sum_5_scale": "1404.0",
+      "rating_users": 317,
+      "mean_5_scale": "4.429022082018927444794952681",
+      "score_10_scale": "8.9",
+      "rating_timestamp_min": 829760898,
+      "rating_timestamp_max": 1537157510,
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "user_tags": {
+        "prison": 1,
+        "stephen king": 1,
+        "wrongful imprisonment": 1,
+        "morgan freeman": 1
+      },
+      "summary_rule": "Original factual introduction using verified year, genres and directors",
+      "sample_reviews": "Original generated demonstration text; author explicitly marked as demo"
+    },
+    {
+      "movieId": "296",
+      "imdbId": "tt0110912",
+      "tmdbId": "680",
+      "movie_source": "movies.csv",
+      "movie_url": "https://movielens.org/movies/296",
+      "original_title": "Pulp Fiction (1994)",
+      "wikidata_movie": "http://www.wikidata.org/entity/Q104123",
+      "matching_rule": "Exact IMDb ID from links.csv, Wikidata P345; director P57",
+      "directors": [
+        {
+          "wikidata_id": "Q3772",
+          "name": "Quentin Tarantino",
+          "source": "https://www.wikidata.org/wiki/Q3772"
+        }
+      ],
+      "rating_source": "ratings.csv",
+      "rating_sum_5_scale": "1288.5",
+      "rating_users": 307,
+      "mean_5_scale": "4.197068403908794788273615635",
+      "score_10_scale": "8.4",
+      "rating_timestamp_min": 829760898,
+      "rating_timestamp_max": 1537157527,
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "user_tags": {
+        "good dialogue": 2,
+        "great soundtrack": 2,
+        "non-linear": 2,
+        "cult film": 2,
+        "drugs": 2,
+        "quentin tarantino": 2,
+        "tarantino": 2,
+        "hit men": 2,
+        "1990s": 1,
+        "achronological": 1,
+        "action": 1,
+        "action packed": 1,
+        "aggressive": 1,
+        "amazing": 1,
+        "amazing dialogues": 1,
+        "anthology": 1,
+        "assassin": 1,
+        "atmospheric": 1,
+        "awesome": 1,
+        "bad ass": 1,
+        "bad language": 1,
+        "bad-ass": 1,
+        "bible": 1,
+        "biblical references": 1,
+        "big boys with guns": 1,
+        "big name actors": 1,
+        "black comedy": 1,
+        "black humor": 1,
+        "black humour": 1,
+        "blood": 1,
+        "blood splatters": 1,
+        "bloody": 1,
+        "bruce willis": 1,
+        "brutality": 1,
+        "casual violence": 1,
+        "character development": 1,
+        "characters": 1,
+        "classic": 1,
+        "classic movie": 1,
+        "coke": 1,
+        "comedy": 1,
+        "conversation": 1,
+        "cool": 1,
+        "cool style": 1,
+        "crime": 1,
+        "crime scene scrubbing": 1,
+        "cult": 1,
+        "cult classic": 1,
+        "dance": 1,
+        "dancing": 1,
+        "dark": 1,
+        "dark comedy": 1,
+        "dark humor": 1,
+        "dialogue": 1,
+        "different": 1,
+        "diner": 1,
+        "disjointed timeline": 1,
+        "disturbing": 1,
+        "drama": 1,
+        "drug overdose": 1,
+        "drugs & music": 1,
+        "ensemble cast": 1,
+        "entertaining": 1,
+        "entirely dialogue": 1,
+        "episodic": 1,
+        "exciting": 1,
+        "fast paced": 1,
+        "fast-paced": 1,
+        "film noir": 1,
+        "film-noir": 1,
+        "foul language": 1,
+        "fun": 1,
+        "funny": 1,
+        "gangster": 1,
+        "gangsters": 1,
+        "genius": 1,
+        "golden watch": 1,
+        "good music": 1,
+        "gore": 1,
+        "great acting": 1,
+        "great dialogue": 1,
+        "gritty": 1,
+        "guns": 1,
+        "harvey keitel": 1,
+        "heroin": 1,
+        "highly quotable": 1,
+        "hitman": 1,
+        "homosexuality": 1,
+        "humour": 1,
+        "iconic": 1,
+        "imdb top 250": 1,
+        "innovative": 1,
+        "intellectual": 1,
+        "intelligent": 1,
+        "intense": 1,
+        "interesting": 1,
+        "intertwining storylines": 1,
+        "interwoven storylines": 1,
+        "ironic": 1,
+        "irony": 1,
+        "john travolta": 1,
+        "killer-as-protagonist": 1,
+        "los angeles": 1,
+        "mafia": 1,
+        "masterpiece": 1,
+        "meaningless violence": 1,
+        "milkshake": 1,
+        "mobster": 1,
+        "mobsters": 1,
+        "monologue": 1,
+        "motherfucker": 1,
+        "multiple stories": 1,
+        "multiple storylines": 1,
+        "neo-noir": 1,
+        "noir": 1,
+        "non-linear timeline": 1,
+        "nonlinear": 1,
+        "nonlinear narrative": 1,
+        "nonlinear storyline": 1,
+        "nonlinear timeline": 1,
+        "notable soundtrack": 1,
+        "offensive": 1,
+        "organised crime": 1,
+        "organized crime": 1,
+        "original": 1,
+        "original plot": 1,
+        "out of order": 1,
+        "palme d'or": 1,
+        "parody": 1,
+        "philosophical": 1,
+        "pop culture references": 1,
+        "psychological": 1,
+        "pulp": 1,
+        "quirky": 1,
+        "quotable": 1,
+        "r:disturbing violent content including rape": 1,
+        "r:disturbing violent images": 1,
+        "r:graphic sexuality": 1,
+        "r:some violence": 1,
+        "r:strong bloody violence": 1,
+        "r:strong language": 1,
+        "r:sustained strong stylized violence": 1,
+        "r:violence": 1,
+        "random": 1,
+        "rape": 1,
+        "retro": 1,
+        "roger avary": 1,
+        "royal with cheese": 1,
+        "samuel l. jackson": 1,
+        "sarcasm": 1,
+        "satire": 1,
+        "sexy": 1,
+        "smart writing": 1,
+        "sophisticated": 1,
+        "soundtrack": 1,
+        "splatter": 1,
+        "steve buscemi": 1,
+        "storytelling": 1,
+        "stylish": 1,
+        "stylized": 1,
+        "suspense": 1,
+        "thought-provoking": 1,
+        "thriller": 1,
+        "travolta": 1,
+        "twist ending": 1,
+        "uma thurman": 1,
+        "unique": 1,
+        "unpredictable": 1,
+        "unusual": 1,
+        "very funny": 1,
+        "violence": 1,
+        "violent": 1,
+        "witty": 1
+      },
+      "summary_rule": "Original factual introduction using verified year, genres and directors",
+      "sample_reviews": "Original generated demonstration text; author explicitly marked as demo"
+    },
+    {
+      "movieId": "593",
+      "imdbId": "tt0102926",
+      "tmdbId": "274",
+      "movie_source": "movies.csv",
+      "movie_url": "https://movielens.org/movies/593",
+      "original_title": "Silence of the Lambs, The (1991)",
+      "wikidata_movie": "http://www.wikidata.org/entity/Q133654",
+      "matching_rule": "Exact IMDb ID from links.csv, Wikidata P345; director P57",
+      "directors": [
+        {
+          "wikidata_id": "Q48987",
+          "name": "Jonathan Demme",
+          "source": "https://www.wikidata.org/wiki/Q48987"
+        }
+      ],
+      "rating_source": "ratings.csv",
+      "rating_sum_5_scale": "1161.0",
+      "rating_users": 279,
+      "mean_5_scale": "4.161290322580645161290322581",
+      "score_10_scale": "8.3",
+      "rating_timestamp_min": 831940167,
+      "rating_timestamp_max": 1537157523,
+      "genres": [
+        "Crime",
+        "Horror",
+        "Thriller"
+      ],
+      "user_tags": {
+        "hannibal lector": 1,
+        "disturbing": 1,
+        "drama": 1,
+        "gothic": 1,
+        "psychology": 1,
+        "suspense": 1
+      },
+      "summary_rule": "Original factual introduction using verified year, genres and directors",
+      "sample_reviews": "Original generated demonstration text; author explicitly marked as demo"
+    },
+    {
+      "movieId": "2571",
+      "imdbId": "tt0133093",
+      "tmdbId": "603",
+      "movie_source": "movies.csv",
+      "movie_url": "https://movielens.org/movies/2571",
+      "original_title": "Matrix, The (1999)",
+      "wikidata_movie": "http://www.wikidata.org/entity/Q83495",
+      "matching_rule": "Exact IMDb ID from links.csv, Wikidata P345; director P57",
+      "directors": [
+        {
+          "wikidata_id": "Q9544977",
+          "name": "Lilly Wachowski",
+          "source": "https://www.wikidata.org/wiki/Q9544977"
+        },
+        {
+          "wikidata_id": "Q9545711",
+          "name": "Lana Wachowski",
+          "source": "https://www.wikidata.org/wiki/Q9545711"
+        }
+      ],
+      "rating_source": "ratings.csv",
+      "rating_sum_5_scale": "1165.5",
+      "rating_users": 278,
+      "mean_5_scale": "4.192446043165467625899280576",
+      "score_10_scale": "8.4",
+      "rating_timestamp_min": 926510261,
+      "rating_timestamp_max": 1535709487,
+      "genres": [
+        "Action",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "user_tags": {
+        "martial arts": 1,
+        "sci-fi": 1,
+        "alternate universe": 1,
+        "philosophy": 1,
+        "post apocalyptic": 1
+      },
+      "summary_rule": "Original factual introduction using verified year, genres and directors",
+      "sample_reviews": "Original generated demonstration text; author explicitly marked as demo"
+    },
+    {
+      "movieId": "260",
+      "imdbId": "tt0076759",
+      "tmdbId": "11",
+      "movie_source": "movies.csv",
+      "movie_url": "https://movielens.org/movies/260",
+      "original_title": "Star Wars: Episode IV - A New Hope (1977)",
+      "wikidata_movie": "http://www.wikidata.org/entity/Q17738",
+      "matching_rule": "Exact IMDb ID from links.csv, Wikidata P345; director P57",
+      "directors": [
+        {
+          "wikidata_id": "Q38222",
+          "name": "George Lucas",
+          "source": "https://www.wikidata.org/wiki/Q38222"
+        }
+      ],
+      "rating_source": "ratings.csv",
+      "rating_sum_5_scale": "1062.0",
+      "rating_users": 251,
+      "mean_5_scale": "4.231075697211155378486055777",
+      "score_10_scale": "8.5",
+      "rating_timestamp_min": 840306238,
+      "rating_timestamp_max": 1535627138,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "user_tags": {
+        "classic": 2,
+        "space action": 2,
+        "action": 1,
+        "sci-fi": 3,
+        "epic": 2,
+        "great soundtrack": 1,
+        "classic sci-fi": 3,
+        "engrossing adventure": 1,
+        "nerd": 1,
+        "space epic": 1,
+        "oldie but goodie": 1,
+        "star wars": 2,
+        "robots and androids": 1,
+        "space": 1,
+        "space adventure": 1,
+        "darth vader": 1,
+        "luke skywalker": 1,
+        "space opera": 1
+      },
+      "summary_rule": "Original factual introduction using verified year, genres and directors",
+      "sample_reviews": "Original generated demonstration text; author explicitly marked as demo"
+    },
+    {
+      "movieId": "480",
+      "imdbId": "tt0107290",
+      "tmdbId": "329",
+      "movie_source": "movies.csv",
+      "movie_url": "https://movielens.org/movies/480",
+      "original_title": "Jurassic Park (1993)",
+      "wikidata_movie": "http://www.wikidata.org/entity/Q167726",
+      "matching_rule": "Exact IMDb ID from links.csv, Wikidata P345; director P57",
+      "directors": [
+        {
+          "wikidata_id": "Q8877",
+          "name": "Steven Spielberg",
+          "source": "https://www.wikidata.org/wiki/Q8877"
+        }
+      ],
+      "rating_source": "ratings.csv",
+      "rating_sum_5_scale": "892.5",
+      "rating_users": 238,
+      "mean_5_scale": "3.75",
+      "score_10_scale": "7.5",
+      "rating_timestamp_min": 832699656,
+      "rating_timestamp_max": 1533949907,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "user_tags": {
+        "dinosaur": 1
+      },
+      "summary_rule": "Original factual introduction using verified year, genres and directors",
+      "sample_reviews": "Original generated demonstration text; author explicitly marked as demo"
+    },
+    {
+      "movieId": "110",
+      "imdbId": "tt0112573",
+      "tmdbId": "197",
+      "movie_source": "movies.csv",
+      "movie_url": "https://movielens.org/movies/110",
+      "original_title": "Braveheart (1995)",
+      "wikidata_movie": "http://www.wikidata.org/entity/Q162729",
+      "matching_rule": "Exact IMDb ID from links.csv, Wikidata P345; director P57",
+      "directors": [
+        {
+          "wikidata_id": "Q42229",
+          "name": "Mel Gibson",
+          "source": "https://www.wikidata.org/wiki/Q42229"
+        }
+      ],
+      "rating_source": "ratings.csv",
+      "rating_sum_5_scale": "955.5",
+      "rating_users": 237,
+      "mean_5_scale": "4.031645569620253164556962025",
+      "score_10_scale": "8.1",
+      "rating_timestamp_min": 829760897,
+      "rating_timestamp_max": 1532993855,
+      "genres": [
+        "Action",
+        "Drama",
+        "War"
+      ],
+      "user_tags": {
+        "beautiful scenery": 1,
+        "epic": 1,
+        "historical": 1,
+        "inspirational": 1,
+        "medieval": 1,
+        "mel gibson": 1,
+        "oscar (best cinematography)": 1,
+        "revenge": 1,
+        "sword fight": 1,
+        "scotland": 1
+      },
+      "summary_rule": "Original factual introduction using verified year, genres and directors",
+      "sample_reviews": "Original generated demonstration text; author explicitly marked as demo"
+    },
+    {
+      "movieId": "589",
+      "imdbId": "tt0103064",
+      "tmdbId": "280",
+      "movie_source": "movies.csv",
+      "movie_url": "https://movielens.org/movies/589",
+      "original_title": "Terminator 2: Judgment Day (1991)",
+      "wikidata_movie": "http://www.wikidata.org/entity/Q170564",
+      "matching_rule": "Exact IMDb ID from links.csv, Wikidata P345; director P57",
+      "directors": [
+        {
+          "wikidata_id": "Q42574",
+          "name": "James Cameron",
+          "source": "https://www.wikidata.org/wiki/Q42574"
+        }
+      ],
+      "rating_source": "ratings.csv",
+      "rating_sum_5_scale": "889.5",
+      "rating_users": 224,
+      "mean_5_scale": "3.970982142857142857142857143",
+      "score_10_scale": "7.9",
+      "rating_timestamp_min": 832695327,
+      "rating_timestamp_max": 1535709683,
+      "genres": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "user_tags": {
+        "apocalypse": 1,
+        "arnold schwarzenegger": 1,
+        "nuclear war": 1,
+        "sci-fi": 1,
+        "suspense": 1,
+        "time travel": 1,
+        "robots": 1,
+        "scifi masterpiece": 1
+      },
+      "summary_rule": "Original factual introduction using verified year, genres and directors",
+      "sample_reviews": "Original generated demonstration text; author explicitly marked as demo"
+    },
+    {
+      "movieId": "527",
+      "imdbId": "tt0108052",
+      "tmdbId": "424",
+      "movie_source": "movies.csv",
+      "movie_url": "https://movielens.org/movies/527",
+      "original_title": "Schindler's List (1993)",
+      "wikidata_movie": "http://www.wikidata.org/entity/Q483941",
+      "matching_rule": "Exact IMDb ID from links.csv, Wikidata P345; director P57",
+      "directors": [
+        {
+          "wikidata_id": "Q8877",
+          "name": "Steven Spielberg",
+          "source": "https://www.wikidata.org/wiki/Q8877"
+        }
+      ],
+      "rating_source": "ratings.csv",
+      "rating_sum_5_scale": "929.5",
+      "rating_users": 220,
+      "mean_5_scale": "4.225",
+      "score_10_scale": "8.5",
+      "rating_timestamp_min": 832840391,
+      "rating_timestamp_max": 1535827023,
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "user_tags": {
+        "moving": 1,
+        "thought-provoking": 1,
+        "holocaust": 2,
+        "based on a true story": 1,
+        "biography": 1,
+        "disturbing": 1
+      },
+      "summary_rule": "Original factual introduction using verified year, genres and directors",
+      "sample_reviews": "Original generated demonstration text; author explicitly marked as demo"
+    },
+    {
+      "movieId": "2959",
+      "imdbId": "tt0137523",
+      "tmdbId": "550",
+      "movie_source": "movies.csv",
+      "movie_url": "https://movielens.org/movies/2959",
+      "original_title": "Fight Club (1999)",
+      "wikidata_movie": "http://www.wikidata.org/entity/Q190050",
+      "matching_rule": "Exact IMDb ID from links.csv, Wikidata P345; director P57",
+      "directors": [
+        {
+          "wikidata_id": "Q184903",
+          "name": "David Fincher",
+          "source": "https://www.wikidata.org/wiki/Q184903"
+        }
+      ],
+      "rating_source": "ratings.csv",
+      "rating_sum_5_scale": "931.5",
+      "rating_users": 218,
+      "mean_5_scale": "4.272935779816513761467889908",
+      "score_10_scale": "8.5",
+      "rating_timestamp_min": 944939962,
+      "rating_timestamp_max": 1537157521,
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "user_tags": {
+        "dark comedy": 3,
+        "psychology": 2,
+        "thought-provoking": 2,
+        "twist ending": 2,
+        "violence": 2,
+        "action": 1,
+        "atmospheric": 1,
+        "based on a book": 1,
+        "brad pitt": 1,
+        "challenging": 1,
+        "chuck palahniuk": 1,
+        "classic": 1,
+        "clever": 1,
+        "complicated": 1,
+        "consumerism": 1,
+        "crime": 1,
+        "dark": 1,
+        "david fincher": 1,
+        "disturbing": 1,
+        "double life": 1,
+        "edward norton": 1,
+        "fighting": 1,
+        "great acting": 1,
+        "helena bonham carter": 1,
+        "imaginary friend": 1,
+        "imdb top 250": 1,
+        "mental illness": 1,
+        "mind-blowing": 1,
+        "mindfuck": 1,
+        "narrated": 1,
+        "nudity (topless)": 1,
+        "palahnuik": 1,
+        "philosophical": 1,
+        "philosophy": 1,
+        "postmodern": 1,
+        "powerful ending": 1,
+        "psychological": 1,
+        "psychological thriller": 1,
+        "quirky": 1,
+        "satirical": 1,
+        "schizophrenia": 1,
+        "social commentary": 1,
+        "societal criticism": 1,
+        "stylized": 1,
+        "surreal": 1,
+        "terrorism": 1,
+        "twist": 1,
+        "violent": 1
+      },
+      "summary_rule": "Original factual introduction using verified year, genres and directors",
+      "sample_reviews": "Original generated demonstration text; author explicitly marked as demo"
+    },
+    {
+      "movieId": "1",
+      "imdbId": "tt0114709",
+      "tmdbId": "862",
+      "movie_source": "movies.csv",
+      "movie_url": "https://movielens.org/movies/1",
+      "original_title": "Toy Story (1995)",
+      "wikidata_movie": "http://www.wikidata.org/entity/Q171048",
+      "matching_rule": "Exact IMDb ID from links.csv, Wikidata P345; director P57",
+      "directors": [
+        {
+          "wikidata_id": "Q269214",
+          "name": "John Lasseter",
+          "source": "https://www.wikidata.org/wiki/Q269214"
+        }
+      ],
+      "rating_source": "ratings.csv",
+      "rating_sum_5_scale": "843.0",
+      "rating_users": 215,
+      "mean_5_scale": "3.920930232558139534883720930",
+      "score_10_scale": "7.8",
+      "rating_timestamp_min": 829322340,
+      "rating_timestamp_max": 1535709666,
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Children",
+        "Comedy",
+        "Fantasy"
+      ],
+      "user_tags": {
+        "pixar": 2,
+        "fun": 1
+      },
+      "summary_rule": "Original factual introduction using verified year, genres and directors",
+      "sample_reviews": "Original generated demonstration text; author explicitly marked as demo"
+    },
+    {
+      "movieId": "1196",
+      "imdbId": "tt0080684",
+      "tmdbId": "1891",
+      "movie_source": "movies.csv",
+      "movie_url": "https://movielens.org/movies/1196",
+      "original_title": "Star Wars: Episode V - The Empire Strikes Back (1980)",
+      "wikidata_movie": "http://www.wikidata.org/entity/Q181795",
+      "matching_rule": "Exact IMDb ID from links.csv, Wikidata P345; director P57",
+      "directors": [
+        {
+          "wikidata_id": "Q119348",
+          "name": "Irvin Kershner",
+          "source": "https://www.wikidata.org/wiki/Q119348"
+        }
+      ],
+      "rating_source": "ratings.csv",
+      "rating_sum_5_scale": "889.5",
+      "rating_users": 211,
+      "mean_5_scale": "4.215639810426540284360189573",
+      "score_10_scale": "8.4",
+      "rating_timestamp_min": 850467408,
+      "rating_timestamp_max": 1535627133,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "user_tags": {
+        "i am your father": 1,
+        "space": 1,
+        "space opera": 1,
+        "classic": 1,
+        "george lucas": 1,
+        "harrison ford": 1,
+        "music": 1,
+        "original plot": 1,
+        "sci-fi": 1,
+        "sequel": 1
+      },
+      "summary_rule": "Original factual introduction using verified year, genres and directors",
+      "sample_reviews": "Original generated demonstration text; author explicitly marked as demo"
+    },
+    {
+      "movieId": "50",
+      "imdbId": "tt0114814",
+      "tmdbId": "629",
+      "movie_source": "movies.csv",
+      "movie_url": "https://movielens.org/movies/50",
+      "original_title": "Usual Suspects, The (1995)",
+      "wikidata_movie": "http://www.wikidata.org/entity/Q132351",
+      "matching_rule": "Exact IMDb ID from links.csv, Wikidata P345; director P57",
+      "directors": [
+        {
+          "wikidata_id": "Q220751",
+          "name": "Bryan Singer",
+          "source": "https://www.wikidata.org/wiki/Q220751"
+        }
+      ],
+      "rating_source": "ratings.csv",
+      "rating_sum_5_scale": "864.5",
+      "rating_users": 204,
+      "mean_5_scale": "4.237745098039215686274509804",
+      "score_10_scale": "8.5",
+      "rating_timestamp_min": 829760898,
+      "rating_timestamp_max": 1537157516,
+      "genres": [
+        "Crime",
+        "Mystery",
+        "Thriller"
+      ],
+      "user_tags": {
+        "mindfuck": 1,
+        "suspense": 1,
+        "thriller": 1,
+        "tricky": 1,
+        "twist ending": 1,
+        "heist": 1
+      },
+      "summary_rule": "Original factual introduction using verified year, genres and directors",
+      "sample_reviews": "Original generated demonstration text; author explicitly marked as demo"
+    },
+    {
+      "movieId": "2858",
+      "imdbId": "tt0169547",
+      "tmdbId": "14",
+      "movie_source": "movies.csv",
+      "movie_url": "https://movielens.org/movies/2858",
+      "original_title": "American Beauty (1999)",
+      "wikidata_movie": "http://www.wikidata.org/entity/Q25139",
+      "matching_rule": "Exact IMDb ID from links.csv, Wikidata P345; director P57",
+      "directors": [
+        {
+          "wikidata_id": "Q223233",
+          "name": "Sam Mendes",
+          "source": "https://www.wikidata.org/wiki/Q223233"
+        }
+      ],
+      "rating_source": "ratings.csv",
+      "rating_sum_5_scale": "827.5",
+      "rating_users": 204,
+      "mean_5_scale": "4.056372549019607843137254902",
+      "score_10_scale": "8.1",
+      "rating_timestamp_min": 939028383,
+      "rating_timestamp_max": 1533953776,
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "user_tags": {},
+      "summary_rule": "Original factual introduction using verified year, genres and directors",
+      "sample_reviews": "Original generated demonstration text; author explicitly marked as demo"
+    },
+    {
+      "movieId": "47",
+      "imdbId": "tt0114369",
+      "tmdbId": "807",
+      "movie_source": "movies.csv",
+      "movie_url": "https://movielens.org/movies/47",
+      "original_title": "Seven (a.k.a. Se7en) (1995)",
+      "wikidata_movie": "http://www.wikidata.org/entity/Q190908",
+      "matching_rule": "Exact IMDb ID from links.csv, Wikidata P345; director P57",
+      "directors": [
+        {
+          "wikidata_id": "Q184903",
+          "name": "David Fincher",
+          "source": "https://www.wikidata.org/wiki/Q184903"
+        }
+      ],
+      "rating_source": "ratings.csv",
+      "rating_sum_5_scale": "807.0",
+      "rating_users": 203,
+      "mean_5_scale": "3.975369458128078817733990148",
+      "score_10_scale": "8.0",
+      "rating_timestamp_min": 829760898,
+      "rating_timestamp_max": 1533872325,
+      "genres": [
+        "Mystery",
+        "Thriller"
+      ],
+      "user_tags": {
+        "mystery": 1,
+        "twist ending": 1,
+        "serial killer": 1
+      },
+      "summary_rule": "Original factual introduction using verified year, genres and directors",
+      "sample_reviews": "Original generated demonstration text; author explicitly marked as demo"
+    },
+    {
+      "movieId": "780",
+      "imdbId": "tt0116629",
+      "tmdbId": "602",
+      "movie_source": "movies.csv",
+      "movie_url": "https://movielens.org/movies/780",
+      "original_title": "Independence Day (a.k.a. ID4) (1996)",
+      "wikidata_movie": "http://www.wikidata.org/entity/Q105387",
+      "matching_rule": "Exact IMDb ID from links.csv, Wikidata P345; director P57",
+      "directors": [
+        {
+          "wikidata_id": "Q60100",
+          "name": "Roland Emmerich",
+          "source": "https://www.wikidata.org/wiki/Q60100"
+        }
+      ],
+      "rating_source": "ratings.csv",
+      "rating_sum_5_scale": "696.0",
+      "rating_users": 202,
+      "mean_5_scale": "3.445544554455445544554455446",
+      "score_10_scale": "6.9",
+      "rating_timestamp_min": 836643313,
+      "rating_timestamp_max": 1525552465,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "user_tags": {
+        "aliens": 1
+      },
+      "summary_rule": "Original factual introduction using verified year, genres and directors",
+      "sample_reviews": "Original generated demonstration text; author explicitly marked as demo"
+    },
+    {
+      "movieId": "150",
+      "imdbId": "tt0112384",
+      "tmdbId": "568",
+      "movie_source": "movies.csv",
+      "movie_url": "https://movielens.org/movies/150",
+      "original_title": "Apollo 13 (1995)",
+      "wikidata_movie": "http://www.wikidata.org/entity/Q106428",
+      "matching_rule": "Exact IMDb ID from links.csv, Wikidata P345; director P57",
+      "directors": [
+        {
+          "wikidata_id": "Q103646",
+          "name": "Ron Howard",
+          "source": "https://www.wikidata.org/wiki/Q103646"
+        }
+      ],
+      "rating_source": "ratings.csv",
+      "rating_sum_5_scale": "773.0",
+      "rating_users": 201,
+      "mean_5_scale": "3.845771144278606965174129353",
+      "score_10_scale": "7.7",
+      "rating_timestamp_min": 828124615,
+      "rating_timestamp_max": 1535827366,
+      "genres": [
+        "Adventure",
+        "Drama",
+        "IMAX"
+      ],
+      "user_tags": {
+        "moon": 1,
+        "nasa": 1,
+        "space": 1
+      },
+      "summary_rule": "Original factual introduction using verified year, genres and directors",
+      "sample_reviews": "Original generated demonstration text; author explicitly marked as demo"
+    },
+    {
+      "movieId": "1198",
+      "imdbId": "tt0082971",
+      "tmdbId": "85",
+      "movie_source": "movies.csv",
+      "movie_url": "https://movielens.org/movies/1198",
+      "original_title": "Raiders of the Lost Ark (Indiana Jones and the Raiders of the Lost Ark) (1981)",
+      "wikidata_movie": "http://www.wikidata.org/entity/Q174284",
+      "matching_rule": "Exact IMDb ID from links.csv, Wikidata P345; director P57",
+      "directors": [
+        {
+          "wikidata_id": "Q8877",
+          "name": "Steven Spielberg",
+          "source": "https://www.wikidata.org/wiki/Q8877"
+        }
+      ],
+      "rating_source": "ratings.csv",
+      "rating_sum_5_scale": "841.5",
+      "rating_users": 200,
+      "mean_5_scale": "4.2075",
+      "score_10_scale": "8.4",
+      "rating_timestamp_min": 850467408,
+      "rating_timestamp_max": 1535627318,
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "user_tags": {
+        "adventure": 1,
+        "archaeology": 2,
+        "indiana jones": 2,
+        "steven spielberg": 1,
+        "treasure hunt": 1,
+        "ark of the covenant": 1
+      },
+      "summary_rule": "Original factual introduction using verified year, genres and directors",
+      "sample_reviews": "Original generated demonstration text; author explicitly marked as demo"
+    },
+    {
+      "movieId": "4993",
+      "imdbId": "tt0120737",
+      "tmdbId": "120",
+      "movie_source": "movies.csv",
+      "movie_url": "https://movielens.org/movies/4993",
+      "original_title": "Lord of the Rings: The Fellowship of the Ring, The (2001)",
+      "wikidata_movie": "http://www.wikidata.org/entity/Q127367",
+      "matching_rule": "Exact IMDb ID from links.csv, Wikidata P345; director P57",
+      "directors": [
+        {
+          "wikidata_id": "Q4465",
+          "name": "Peter Jackson",
+          "source": "https://www.wikidata.org/wiki/Q4465"
+        }
+      ],
+      "rating_source": "ratings.csv",
+      "rating_sum_5_scale": "813.0",
+      "rating_users": 198,
+      "mean_5_scale": "4.106060606060606060606060606",
+      "score_10_scale": "8.2",
+      "rating_timestamp_min": 1009692470,
+      "rating_timestamp_max": 1537157644,
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "user_tags": {
+        "fantasy": 1,
+        "high fantasy": 1,
+        "magic": 1,
+        "mythology": 1,
+        "tolkien": 1,
+        "wizards": 1,
+        "tolkein": 1
+      },
+      "summary_rule": "Original factual introduction using verified year, genres and directors",
+      "sample_reviews": "Original generated demonstration text; author explicitly marked as demo"
+    },
+    {
+      "movieId": "1210",
+      "imdbId": "tt0086190",
+      "tmdbId": "1892",
+      "movie_source": "movies.csv",
+      "movie_url": "https://movielens.org/movies/1210",
+      "original_title": "Star Wars: Episode VI - Return of the Jedi (1983)",
+      "wikidata_movie": "http://www.wikidata.org/entity/Q181803",
+      "matching_rule": "Exact IMDb ID from links.csv, Wikidata P345; director P57",
+      "directors": [
+        {
+          "wikidata_id": "Q471402",
+          "name": "Richard Marquand",
+          "source": "https://www.wikidata.org/wiki/Q471402"
+        }
+      ],
+      "rating_source": "ratings.csv",
+      "rating_sum_5_scale": "811.0",
+      "rating_users": 196,
+      "mean_5_scale": "4.137755102040816326530612245",
+      "score_10_scale": "8.3",
+      "rating_timestamp_min": 851609335,
+      "rating_timestamp_max": 1535627154,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "user_tags": {
+        "darth vader": 1,
+        "luke skywalker": 1,
+        "space opera": 1
+      },
+      "summary_rule": "Original factual introduction using verified year, genres and directors",
+      "sample_reviews": "Original generated demonstration text; author explicitly marked as demo"
+    },
+    {
+      "movieId": "858",
+      "imdbId": "tt0068646",
+      "tmdbId": "238",
+      "movie_source": "movies.csv",
+      "movie_url": "https://movielens.org/movies/858",
+      "original_title": "Godfather, The (1972)",
+      "wikidata_movie": "http://www.wikidata.org/entity/Q47703",
+      "matching_rule": "Exact IMDb ID from links.csv, Wikidata P345; director P57",
+      "directors": [
+        {
+          "wikidata_id": "Q56094",
+          "name": "Francis Ford Coppola",
+          "source": "https://www.wikidata.org/wiki/Q56094"
+        }
+      ],
+      "rating_source": "ratings.csv",
+      "rating_sum_5_scale": "823.5",
+      "rating_users": 192,
+      "mean_5_scale": "4.2890625",
+      "score_10_scale": "8.6",
+      "rating_timestamp_min": 854473349,
+      "rating_timestamp_max": 1537157513,
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "user_tags": {
+        "mafia": 1
+      },
+      "summary_rule": "Original factual introduction using verified year, genres and directors",
+      "sample_reviews": "Original generated demonstration text; author explicitly marked as demo"
+    },
+    {
+      "movieId": "457",
+      "imdbId": "tt0106977",
+      "tmdbId": "5503",
+      "movie_source": "movies.csv",
+      "movie_url": "https://movielens.org/movies/457",
+      "original_title": "Fugitive, The (1993)",
+      "wikidata_movie": "http://www.wikidata.org/entity/Q156309",
+      "matching_rule": "Exact IMDb ID from links.csv, Wikidata P345; director P57",
+      "directors": [
+        {
+          "wikidata_id": "Q504461",
+          "name": "Andrew Davis",
+          "source": "https://www.wikidata.org/wiki/Q504461"
+        }
+      ],
+      "rating_source": "ratings.csv",
+      "rating_sum_5_scale": "758.5",
+      "rating_users": 190,
+      "mean_5_scale": "3.992105263157894736842105263",
+      "score_10_scale": "8.0",
+      "rating_timestamp_min": 831940127,
+      "rating_timestamp_max": 1535827096,
+      "genres": [
+        "Thriller"
+      ],
+      "user_tags": {
+        "based on a tv show": 1
+      },
+      "summary_rule": "Original factual introduction using verified year, genres and directors",
+      "sample_reviews": "Original generated demonstration text; author explicitly marked as demo"
+    },
+    {
+      "movieId": "592",
+      "imdbId": "tt0096895",
+      "tmdbId": "268",
+      "movie_source": "movies.csv",
+      "movie_url": "https://movielens.org/movies/592",
+      "original_title": "Batman (1989)",
+      "wikidata_movie": "http://www.wikidata.org/entity/Q116852",
+      "matching_rule": "Exact IMDb ID from links.csv, Wikidata P345; director P57",
+      "directors": [
+        {
+          "wikidata_id": "Q56008",
+          "name": "Tim Burton",
+          "source": "https://www.wikidata.org/wiki/Q56008"
+        }
+      ],
+      "rating_source": "ratings.csv",
+      "rating_sum_5_scale": "648.0",
+      "rating_users": 189,
+      "mean_5_scale": "3.428571428571428571428571429",
+      "score_10_scale": "6.9",
+      "rating_timestamp_min": 828124615,
+      "rating_timestamp_max": 1535709911,
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "user_tags": {
+        "superhero": 1
+      },
+      "summary_rule": "Original factual introduction using verified year, genres and directors",
+      "sample_reviews": "Original generated demonstration text; author explicitly marked as demo"
+    },
+    {
+      "movieId": "2028",
+      "imdbId": "tt0120815",
+      "tmdbId": "857",
+      "movie_source": "movies.csv",
+      "movie_url": "https://movielens.org/movies/2028",
+      "original_title": "Saving Private Ryan (1998)",
+      "wikidata_movie": "http://www.wikidata.org/entity/Q165817",
+      "matching_rule": "Exact IMDb ID from links.csv, Wikidata P345; director P57",
+      "directors": [
+        {
+          "wikidata_id": "Q8877",
+          "name": "Steven Spielberg",
+          "source": "https://www.wikidata.org/wiki/Q8877"
+        }
+      ],
+      "rating_source": "ratings.csv",
+      "rating_sum_5_scale": "779.5",
+      "rating_users": 188,
+      "mean_5_scale": "4.146276595744680851063829787",
+      "score_10_scale": "8.3",
+      "rating_timestamp_min": 902153951,
+      "rating_timestamp_max": 1535470505,
+      "genres": [
+        "Action",
+        "Drama",
+        "War"
+      ],
+      "user_tags": {
+        "world war ii": 1
+      },
+      "summary_rule": "Original factual introduction using verified year, genres and directors",
+      "sample_reviews": "Original generated demonstration text; author explicitly marked as demo"
+    },
+    {
+      "movieId": "5952",
+      "imdbId": "tt0167261",
+      "tmdbId": "121",
+      "movie_source": "movies.csv",
+      "movie_url": "https://movielens.org/movies/5952",
+      "original_title": "Lord of the Rings: The Two Towers, The (2002)",
+      "wikidata_movie": "http://www.wikidata.org/entity/Q164963",
+      "matching_rule": "Exact IMDb ID from links.csv, Wikidata P345; director P57",
+      "directors": [
+        {
+          "wikidata_id": "Q4465",
+          "name": "Peter Jackson",
+          "source": "https://www.wikidata.org/wiki/Q4465"
+        }
+      ],
+      "rating_source": "ratings.csv",
+      "rating_sum_5_scale": "756.0",
+      "rating_users": 188,
+      "mean_5_scale": "4.021276595744680851063829787",
+      "score_10_scale": "8.0",
+      "rating_timestamp_min": 1040398879,
+      "rating_timestamp_max": 1537157649,
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "user_tags": {
+        "myth": 1,
+        "tolkein": 1
+      },
+      "summary_rule": "Original factual introduction using verified year, genres and directors",
+      "sample_reviews": "Original generated demonstration text; author explicitly marked as demo"
+    },
+    {
+      "movieId": "7153",
+      "imdbId": "tt0167260",
+      "tmdbId": "122",
+      "movie_source": "movies.csv",
+      "movie_url": "https://movielens.org/movies/7153",
+      "original_title": "Lord of the Rings: The Return of the King, The (2003)",
+      "wikidata_movie": "http://www.wikidata.org/entity/Q131074",
+      "matching_rule": "Exact IMDb ID from links.csv, Wikidata P345; director P57",
+      "directors": [
+        {
+          "wikidata_id": "Q4465",
+          "name": "Peter Jackson",
+          "source": "https://www.wikidata.org/wiki/Q4465"
+        }
+      ],
+      "rating_source": "ratings.csv",
+      "rating_sum_5_scale": "762.0",
+      "rating_users": 185,
+      "mean_5_scale": "4.118918918918918918918918919",
+      "score_10_scale": "8.2",
+      "rating_timestamp_min": 1072123275,
+      "rating_timestamp_max": 1537157647,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "user_tags": {
+        "adventure": 1,
+        "ensemble cast": 1,
+        "fantasy": 1,
+        "fantasy world": 1,
+        "great soundtrack": 1,
+        "lord of the rings": 1,
+        "scenic": 1,
+        "stylized": 1,
+        "tolkien": 1,
+        "tolkein": 1
+      },
+      "summary_rule": "Original factual introduction using verified year, genres and directors",
+      "sample_reviews": "Original generated demonstration text; author explicitly marked as demo"
+    },
+    {
+      "movieId": "588",
+      "imdbId": "tt0103639",
+      "tmdbId": "812",
+      "movie_source": "movies.csv",
+      "movie_url": "https://movielens.org/movies/588",
+      "original_title": "Aladdin (1992)",
+      "wikidata_movie": "http://www.wikidata.org/entity/Q215518",
+      "matching_rule": "Exact IMDb ID from links.csv, Wikidata P345; director P57",
+      "directors": [
+        {
+          "wikidata_id": "Q735440",
+          "name": "John Musker",
+          "source": "https://www.wikidata.org/wiki/Q735440"
+        },
+        {
+          "wikidata_id": "Q930209",
+          "name": "Ron Clements",
+          "source": "https://www.wikidata.org/wiki/Q930209"
+        }
+      ],
+      "rating_source": "ratings.csv",
+      "rating_sum_5_scale": "694.0",
+      "rating_users": 183,
+      "mean_5_scale": "3.792349726775956284153005464",
+      "score_10_scale": "7.6",
+      "rating_timestamp_min": 828124615,
+      "rating_timestamp_max": 1534321062,
+      "genres": [
+        "Adventure",
+        "Animation",
+        "Children",
+        "Comedy",
+        "Musical"
+      ],
+      "user_tags": {
+        "disney": 1
+      },
+      "summary_rule": "Original factual introduction using verified year, genres and directors",
+      "sample_reviews": "Original generated demonstration text; author explicitly marked as demo"
+    },
+    {
+      "movieId": "608",
+      "imdbId": "tt0116282",
+      "tmdbId": "275",
+      "movie_source": "movies.csv",
+      "movie_url": "https://movielens.org/movies/608",
+      "original_title": "Fargo (1996)",
+      "wikidata_movie": "http://www.wikidata.org/entity/Q222720",
+      "matching_rule": "Exact IMDb ID from links.csv, Wikidata P345; director P57",
+      "directors": [
+        {
+          "wikidata_id": "Q13595311",
+          "name": "Joel Coen",
+          "source": "https://www.wikidata.org/wiki/Q13595311"
+        },
+        {
+          "wikidata_id": "Q13595531",
+          "name": "Ethan Coen",
+          "source": "https://www.wikidata.org/wiki/Q13595531"
+        }
+      ],
+      "rating_source": "ratings.csv",
+      "rating_sum_5_scale": "745.0",
+      "rating_users": 181,
+      "mean_5_scale": "4.116022099447513812154696133",
+      "score_10_scale": "8.2",
+      "rating_timestamp_min": 829759809,
+      "rating_timestamp_max": 1537235353,
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "user_tags": {
+        "based on a true story": 1,
+        "dark comedy": 1,
+        "kidnapping": 1,
+        "steve buscemi": 1,
+        "coen brothers": 1
+      },
+      "summary_rule": "Original factual introduction using verified year, genres and directors",
+      "sample_reviews": "Original generated demonstration text; author explicitly marked as demo"
+    },
+    {
+      "movieId": "2762",
+      "imdbId": "tt0167404",
+      "tmdbId": "745",
+      "movie_source": "movies.csv",
+      "movie_url": "https://movielens.org/movies/2762",
+      "original_title": "Sixth Sense, The (1999)",
+      "wikidata_movie": "http://www.wikidata.org/entity/Q183063",
+      "matching_rule": "Exact IMDb ID from links.csv, Wikidata P345; director P57",
+      "directors": [
+        {
+          "wikidata_id": "Q51489",
+          "name": "M. Night Shyamalan",
+          "source": "https://www.wikidata.org/wiki/Q51489"
+        }
+      ],
+      "rating_source": "ratings.csv",
+      "rating_sum_5_scale": "697.0",
+      "rating_users": 179,
+      "mean_5_scale": "3.893854748603351955307262570",
+      "score_10_scale": "7.8",
+      "rating_timestamp_min": 935882092,
+      "rating_timestamp_max": 1535709608,
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery"
+      ],
+      "user_tags": {
+        "atmospheric": 1,
+        "bruce willis": 1,
+        "ghosts": 2,
+        "imdb top 250": 1,
+        "mindfuck": 1,
+        "stylized": 1,
+        "twist ending": 1,
+        "i see dead people": 1
+      },
+      "summary_rule": "Original factual introduction using verified year, genres and directors",
+      "sample_reviews": "Original generated demonstration text; author explicitly marked as demo"
+    }
+  ]
+}
